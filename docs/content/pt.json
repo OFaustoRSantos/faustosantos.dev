@@ -892,12 +892,16 @@
         {
           "title": "Proteger estudantes jovens",
           "text": "Defini idade mínima de 13 anos e deixei de fora chat aberto e fórum. A IA nunca publica conteúdo sozinha: uma pessoa aprova."
+        },
+        {
+          "title": "Dar um rosto à marca",
+          "text": "Conduzi uma nova identidade visual: azul de caneta, amarelo de marca-texto e papel quadriculado, da mesa de estudo. O símbolo é uma bola em movimento, e a última bola virou um mascote com 16 poses que reage a cada resposta."
         }
       ],
       "media": {
-        "src": "/images/inova-inicio.webp",
-        "alt": "Início do estudante na INOVA com sequência de estudo, meta do dia e próxima tarefa, conta de demonstração",
-        "caption": "Versão em desenvolvimento da INOVA com conta de demonstração. O site público pode estar diferente; as contas ainda não abriram."
+        "src": "/images/inova-landing.webp",
+        "alt": "Nova página inicial da INOVA: papel quadriculado azul, bola de tênis lançada a 45 graus e o mascote sorrindo onde ela cai",
+        "caption": "Nova versão da INOVA, pronta e ainda não publicada: o site público continua com o visual anterior. As telas do estudante usam conta de demonstração; as contas ainda não abriram."
       },
       "stack": [
         {
@@ -926,8 +930,8 @@
         },
         {
           "date": "Hoje",
-          "title": "Revisar e melhorar",
-          "text": "Melhorando a área de estudo e revisando aulas antes de abrir as contas."
+          "title": "Nova identidade e página inicial",
+          "text": "Mascote, cores e uma página inicial mais curta estão prontos. Publicar é o próximo passo. Melhorando a área de estudo e revisando aulas antes de abrir as contas."
         },
         {
           "date": "Próximo · meta",
@@ -948,6 +952,26 @@
       ],
       "workstreams": [],
       "gallery": [
+        {
+          "src": "/images/inova-mascote.webp",
+          "alt": "Oito poses do mascote da INOVA, uma bola de tênis que cumprimenta, estuda, pensa, comemora, incentiva e saca",
+          "caption": "O mascote: uma bola de tênis com 16 poses. Comemora o acerto e incentiva depois do erro."
+        },
+        {
+          "src": "/images/inova-identidade.webp",
+          "alt": "Quadro da marca INOVA com símbolo, mascote e paleta de cores",
+          "caption": "Identidade visual: símbolo, mascote e cores. Cada bolinha do símbolo é um dia de estudo."
+        },
+        {
+          "src": "/images/inova-pergunta.webp",
+          "alt": "Pergunta de exemplo na página inicial da INOVA respondida corretamente, com o mascote comemorando e a explicação",
+          "caption": "Uma pergunta já na página inicial: o visitante tenta e o mascote explica a resposta."
+        },
+        {
+          "src": "/images/inova-inicio.webp",
+          "alt": "Início do estudante na INOVA com sequência de estudo, meta do dia e próxima tarefa, conta de demonstração",
+          "caption": "Início do estudante: sequência, meta do dia e próxima tarefa."
+        },
         {
           "src": "/images/inova-trilhas.webp",
           "alt": "Trilha de estudo da INOVA para a olimpíada de química com partes e progresso, conta de demonstração",

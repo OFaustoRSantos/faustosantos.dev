@@ -892,12 +892,16 @@
         {
           "title": "Protect young students",
           "text": "Set a minimum age of 13 and left out open chat and forums. AI never publishes content alone: a person approves it."
+        },
+        {
+          "title": "Give the brand a face",
+          "text": "Led a new visual identity: pen blue, highlighter yellow and graph paper, from the study desk. The symbol is a ball in motion, and the last ball became a mascot with 16 poses that reacts to each answer."
         }
       ],
       "media": {
-        "src": "/images/inova-inicio.webp",
-        "alt": "INOVA student home with study streak, daily goal and the next task, demonstration account",
-        "caption": "Development version of INOVA with a demonstration account. The public site may look different; accounts are not open yet."
+        "src": "/images/inova-landing.webp",
+        "alt": "New INOVA home page: blue graph paper, a tennis ball launched at 45 degrees and the smiling mascot where it lands",
+        "caption": "New version of INOVA, ready but not published yet: the public site still shows the previous look. Student screens use a demonstration account; accounts are not open."
       },
       "stack": [
         {
@@ -926,8 +930,8 @@
         },
         {
           "date": "Current",
-          "title": "Review & improve",
-          "text": "Improving the study area and reviewing lessons before accounts open."
+          "title": "New identity & home page",
+          "text": "Mascot, colours and a shorter home page are ready. Publishing them is the next step. Improving the study area and reviewing lessons before accounts open."
         },
         {
           "date": "Next · goal",
@@ -948,6 +952,26 @@
       ],
       "workstreams": [],
       "gallery": [
+        {
+          "src": "/images/inova-mascote.webp",
+          "alt": "Eight poses of the INOVA mascot, a tennis ball that greets, studies, thinks, celebrates, encourages and serves",
+          "caption": "The mascot: a tennis ball with 16 poses. It celebrates a right answer and encourages after a wrong one."
+        },
+        {
+          "src": "/images/inova-identidade.webp",
+          "alt": "INOVA brand board with the symbol, mascot and colour palette",
+          "caption": "Visual identity: symbol, mascot and colours. Each small ball in the symbol is a day of study."
+        },
+        {
+          "src": "/images/inova-pergunta.webp",
+          "alt": "Sample question on the INOVA home page answered correctly, with the mascot celebrating and the explanation",
+          "caption": "A question on the home page: visitors try it, and the mascot explains the answer."
+        },
+        {
+          "src": "/images/inova-inicio.webp",
+          "alt": "INOVA student home with study streak, daily goal and the next task, demonstration account",
+          "caption": "Student home: streak, daily goal and the next task."
+        },
         {
           "src": "/images/inova-trilhas.webp",
           "alt": "INOVA study trail for the chemistry olympiad with parts and progress, demonstration account",

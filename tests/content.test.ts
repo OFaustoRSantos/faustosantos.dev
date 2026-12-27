@@ -77,7 +77,7 @@ test("project identities and metrics remain consistent across languages", () => 
     for (const project of content.projects) {
       assert.match(project.slug, /^[a-z0-9-]+$/);
       assert.equal(project.metrics.length, 3);
-      assert.equal(project.contributions.length + project.workstreams.reduce((total, front) => total + front.contributions.length, 0), { "sistema-san": 5, soel: 5, tsugrowth: 6, research: 4, inova: 5 }[project.slug]);
+      assert.equal(project.contributions.length + project.workstreams.reduce((total, front) => total + front.contributions.length, 0), { "sistema-san": 5, soel: 5, tsugrowth: 6, research: 4, inova: 6 }[project.slug]);
       assert.ok(project.built.trim());
       assert.equal(project.executive.length, 3);
       assert.ok(project.status.trim());

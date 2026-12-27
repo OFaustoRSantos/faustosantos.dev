@@ -146,7 +146,7 @@ test("every case opens with an executive summary, role and status, without empty
       assert.doesNotMatch(html, />Evidence<|>Evidência<|Project archive|Project Archive|Arquivo do projeto|No public demonstration|Nenhuma demonstração pública|media-pending|media-placeholder/);
       if (["sistema-san", "inova"].includes(project)) assert.match(html, /class="project-media"/);
       else assert.doesNotMatch(html, /class="project-media"/);
-      assert.equal((html.match(/class="gallery-item"/g) ?? []).length, ({ "sistema-san": 3, inova: 4 } as Record<string, number>)[project] ?? 0);
+      assert.equal((html.match(/class="gallery-item"/g) ?? []).length, ({ "sistema-san": 3, inova: 8 } as Record<string, number>)[project] ?? 0);
       assert.equal(html.includes('class="section business-section"'), project !== "research");
       if (project === "tsugrowth") assert.doesNotMatch(html, /class="case-links"|app.notion.com/);
       else assert.match(html, /class="case-links"/);
