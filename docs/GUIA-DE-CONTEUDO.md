@@ -148,7 +148,7 @@ O site é uma implementação funcional; a revisão factual e as autorizações 
 | Prep | R$24 mil com dupla (~US$5 mil à época), 45 mil+ views em uma semana, 20+ indicações | Não atribuir fundraising coletivo como individual |
 | Smart Court | Cofundador: pesquisa, arquitetura, fluxos e ~40 telas; software em desenvolvimento; sem telas nem detalhes novos | Resultado da demo prevista para 18/12/2026 não confirmado; data retirada do site |
 | INOVA | 88 aulas em 8 cursos, 9 trilhas, 23 universidades, conforme o site público em 27/12/2026; telas da versão em desenvolvimento com conta de demonstração | Atualizar números quando o site mudar; não publicar preço, datas de lançamento ou número de alunos sem confirmação |
-| Hermes, Jarvis OS, Gargalo, DeclaraClaro, PlateiaViva | Protótipos ou uso pessoal, com dados fictícios nas telas | Nunca apresentar como produto com clientes ou receita |
+| Hermes, Jarvis OS | Protótipos ou uso pessoal, com dados fictícios nas telas | Nunca apresentar como produto com clientes ou receita |
 | Automação familiar | Busca de produtos e cálculo de preços em desenvolvimento | Sem métricas de economia/receita inventadas |
 | Origem pessoal | Versão editorial conservadora | Escrever em primeira pessoa e aprovar detalhes familiares/pessoais |
 

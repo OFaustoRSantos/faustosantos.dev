@@ -550,7 +550,13 @@ html[data-motion-paused] [data-reveal] { transition: none; }
 .exploration-card > p:last-child { font-size: 16px; line-height: 1.75; }
 .exploration-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .exploration-card { grid-column: span 2; display: flex; flex-direction: column; align-items: flex-start; }
-.exploration-card[data-visual] { grid-column: span 3; }
+.exploration-card[data-visual] { grid-column: 1 / -1; }
+@media (min-width: 901px) {
+  .exploration-card[data-visual] { display: grid; grid-template-columns: 1.15fr 1fr; column-gap: 36px; align-items: start; }
+  .exploration-card[data-visual] > * { grid-column: 2; }
+  .exploration-card[data-visual] > .exploration-image { grid-column: 1; grid-row: 1 / span 5; margin: 0; align-self: start; border: 1px solid var(--line); }
+  .exploration-card[data-visual] > .badge { justify-self: start; }
+}
 .exploration-image { display: block; align-self: stretch; margin: -30px -30px 26px; border-bottom: 1px solid var(--line); overflow: hidden; }
 .exploration-image img, .card-visual img, .gallery-item img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
 .exploration-text { font-size: 16px; line-height: 1.75; margin-bottom: 24px; }

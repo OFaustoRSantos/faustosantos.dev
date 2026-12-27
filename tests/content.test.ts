@@ -171,7 +171,7 @@ test("latest corrections distinguish delivered work, reach, pipeline and future 
     assert.match(content.recognition.items[2].description, /90%/);
     assert.match(content.experience.items[1].related.date, /2025/);
     assert.match(content.experience.items[1].related.bullets[2], /FEBRACE.*Prêmio Jovem Cientista/);
-    assert.equal(content.explorations.items.length, 7);
+    assert.equal(content.explorations.items.length, 4);
     assert.match(content.explorations.items[0].role, /Co-founder|Cofundador/);
     for (const item of content.explorations.items) {
       assert.match(item.status, /Work in Progress|Em desenvolvimento|Prototype|Protótipo|Personal use|Uso pessoal/);

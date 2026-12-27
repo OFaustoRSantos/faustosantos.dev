@@ -901,7 +901,7 @@
       "media": {
         "src": "/images/inova-landing.webp",
         "alt": "Nova página inicial da INOVA: papel quadriculado azul, bola de tênis lançada a 45 graus e o mascote sorrindo onde ela cai",
-        "caption": "Nova versão da INOVA, pronta e ainda não publicada: o site público continua com o visual anterior. As telas do estudante usam conta de demonstração; as contas ainda não abriram."
+        "caption": "A nova página inicial da INOVA está no ar. As telas do estudante usam conta de demonstração; as contas ainda não abriram."
       },
       "stack": [
         {
@@ -931,7 +931,7 @@
         {
           "date": "Hoje",
           "title": "Nova identidade e página inicial",
-          "text": "Mascote, cores e uma página inicial mais curta estão prontos. Publicar é o próximo passo. Melhorando a área de estudo e revisando aulas antes de abrir as contas."
+          "text": "Mascote, cores e uma página inicial mais curta estão no ar. Melhorando a área de estudo e revisando aulas antes de abrir as contas."
         },
         {
           "date": "Próximo · meta",
@@ -1228,42 +1228,6 @@
         "image": {
           "src": "/images/jarvis-hoje.webp",
           "alt": "Painel do dia no Jarvis OS com dados fictícios de demonstração"
-        }
-      },
-      {
-        "name": "Gargalo",
-        "role": "Produto e desenvolvimento",
-        "status": "Protótipo · sem clientes nem cobrança",
-        "text": "Um link de diagnóstico para consultores. O cliente responde em poucos minutos e vê onde perde tempo e dinheiro em cada etapa do trabalho.",
-        "business": "O consultor recebe o contato, o relatório e as mensagens de retorno.",
-        "tech": "Node.js e SQLite, sem pacotes externos.",
-        "image": {
-          "src": "/images/gargalo-painel.webp",
-          "alt": "Painel do Gargalo com contatos fictícios"
-        }
-      },
-      {
-        "name": "DeclaraClaro",
-        "role": "Produto e desenvolvimento",
-        "status": "Protótipo · não transmite a declaração",
-        "text": "Ajuda a preparar o imposto de renda: lista de documentos, comparação dos dois modelos, avisos e um roteiro para preencher.",
-        "business": "Para pessoas físicas e para contadores que precisam reunir documentos.",
-        "tech": "Os dados ficam no aparelho da pessoa; os documentos para o contador vão criptografados.",
-        "image": {
-          "src": "/images/declaraclaro-inicio.webp",
-          "alt": "Página inicial do DeclaraClaro com calculadora do imposto de renda"
-        }
-      },
-      {
-        "name": "PlateiaViva",
-        "role": "Produto e desenvolvimento",
-        "status": "Protótipo · ainda não usado em evento real",
-        "text": "A plateia vota, pergunta e avalia a palestra pelo celular, enquanto o telão atualiza ao vivo.",
-        "business": "O palestrante sai com os contatos e um relatório da palestra.",
-        "tech": "Atualização ao vivo e gerador próprio de QR code.",
-        "image": {
-          "src": "/images/plateiaviva-telao.webp",
-          "alt": "Telão do PlateiaViva com enquete ao vivo e votos simulados"
         }
       }
     ]

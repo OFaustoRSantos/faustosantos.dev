@@ -901,7 +901,7 @@
       "media": {
         "src": "/images/inova-landing.webp",
         "alt": "New INOVA home page: blue graph paper, a tennis ball launched at 45 degrees and the smiling mascot where it lands",
-        "caption": "New version of INOVA, ready but not published yet: the public site still shows the previous look. Student screens use a demonstration account; accounts are not open."
+        "caption": "The new INOVA home page is live. Student screens use a demonstration account; accounts are not open."
       },
       "stack": [
         {
@@ -931,7 +931,7 @@
         {
           "date": "Current",
           "title": "New identity & home page",
-          "text": "Mascot, colours and a shorter home page are ready. Publishing them is the next step. Improving the study area and reviewing lessons before accounts open."
+          "text": "Mascot, colours and a shorter home page are live. Improving the study area and reviewing lessons before accounts open."
         },
         {
           "date": "Next · goal",
@@ -1228,42 +1228,6 @@
         "image": {
           "src": "/images/jarvis-hoje.webp",
           "alt": "Jarvis OS daily panel with fictional demonstration data"
-        }
-      },
-      {
-        "name": "Gargalo",
-        "role": "Product & development",
-        "status": "Prototype · no customers or billing",
-        "text": "A diagnosis link for consultants. The client answers in a few minutes and sees where time and money are being lost at each stage of the work.",
-        "business": "The consultant receives the contact, the report and follow-up messages.",
-        "tech": "Node.js and SQLite, without external packages.",
-        "image": {
-          "src": "/images/gargalo-painel.webp",
-          "alt": "Gargalo panel with fictional contacts"
-        }
-      },
-      {
-        "name": "DeclaraClaro",
-        "role": "Product & development",
-        "status": "Prototype · does not submit tax returns",
-        "text": "Helps people prepare the Brazilian income tax return: document list, comparison of the two models, warnings and a guide for filling it in.",
-        "business": "For individuals, and for accountants who need to collect documents.",
-        "tech": "Data stays on the person’s device; documents for the accountant travel encrypted.",
-        "image": {
-          "src": "/images/declaraclaro-inicio.webp",
-          "alt": "DeclaraClaro home page with an income tax calculator"
-        }
-      },
-      {
-        "name": "PlateiaViva",
-        "role": "Product & development",
-        "status": "Prototype · not used in a real event yet",
-        "text": "The audience votes, asks questions and rates the talk by phone, while the big screen updates live.",
-        "business": "The speaker leaves with contacts and a report of the talk.",
-        "tech": "Live updates and an in-house QR code generator.",
-        "image": {
-          "src": "/images/plateiaviva-telao.webp",
-          "alt": "PlateiaViva big screen with a live poll and simulated votes"
         }
       }
     ]

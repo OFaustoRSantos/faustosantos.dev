@@ -125,7 +125,7 @@ test("the English root and Portuguese /pt export the four featured projects", { 
     assert.match(html, /class="experience-track" role="region"/);
     assert.equal((html.match(/class="experience-card(?: research-foundation)?"/g) ?? []).length, 5);
     assert.equal((html.match(/class="experience-bullets"/g) ?? []).length, 5);
-    assert.equal((html.match(/class="exploration-card"/g) ?? []).length, 7);
+    assert.equal((html.match(/class="exploration-card"/g) ?? []).length, 4);
     assert.doesNotMatch(html, /autoplay|Top 45|15K\+|nonprofit|Python/);
   }
 });
