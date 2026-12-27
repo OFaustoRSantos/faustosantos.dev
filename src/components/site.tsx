@@ -125,8 +125,14 @@ function ConstructionOrigin({ text }: { text: Content["construction"]["origin"] 
   </BrickDivider>;
 }
 
+function CardVisual({ project }: { project: Project }) {
+  if (project.media.src) return <div className="card-visual"><Image src={project.media.src} alt={project.media.alt} width={1600} height={1000} sizes="(max-width: 760px) 90vw, 560px" /></div>;
+  return <div className="card-visual card-visual-steps" aria-hidden="true">{project.steps.map((step, i) => <span key={step}><b>{String(i + 1).padStart(2, "0")}</b>{step}</span>)}</div>;
+}
+
 function ProjectCard({ project, index, locale, text }: { project: Project; index: number; locale: Locale; text: Content["work"] }) {
   return <Reveal index={index} className="project-card">
+    <CardVisual project={project} />
     <div className="card-top"><span className="badge">{project.badge}</span></div>
     <h3><a href={href(locale, `projects/${project.slug}`)}>{project.name}<span className="card-arrow" aria-hidden="true">↗</span></a></h3>
     <p className="card-summary">{project.summary}</p>
@@ -138,17 +144,20 @@ function ProjectCard({ project, index, locale, text }: { project: Project; index
   </Reveal>;
 }
 
-const featuredProjectSlugs = ["tsugrowth", "sistema-san", "soel"];
+const featuredProjectSlugs = ["tsugrowth", "sistema-san", "inova", "soel"];
 
 function featuredProjects(content: Content) {
   return featuredProjectSlugs.map((slug) => content.projects.find((project) => project.slug === slug)!);
 }
 
 function Explorations({ content }: { content: Content }) {
+  const text = content.explorations;
   return <section className="section explorations-section"><div className="container">
-    <Eyebrow>{content.explorations.eyebrow}</Eyebrow><h2>{content.explorations.title}</h2>
-    <div className="exploration-grid">{content.explorations.items.map((item) => <article className="exploration-card" key={item.name}>
-      <p className="badge">{item.status}</p><h3>{item.name}</h3><p className="role">{item.role}</p><p>{item.text}</p>
+    <Eyebrow>{text.eyebrow}</Eyebrow><h2>{text.title}</h2>
+    <div className="exploration-grid">{text.items.map((item) => <article className="exploration-card" data-visual={item.image.src ? "" : undefined} key={item.name}>
+      {item.image.src && <a className="exploration-image" href={item.image.src} target="_blank" rel="noopener noreferrer"><Image src={item.image.src} alt={item.image.alt} width={1600} height={1000} sizes="(max-width: 760px) 90vw, 560px" /><span className="sr-only">{text.mediaOpen}</span></a>}
+      <p className="badge">{item.status}</p><h3>{item.name}</h3><p className="role">{item.role}</p><p className="exploration-text">{item.text}</p>
+      <dl className="exploration-facts"><div><dt>{text.businessLabel}</dt><dd>{item.business}</dd></div><div><dt>{text.techLabel}</dt><dd>{item.tech}</dd></div></dl>
     </article>)}</div>
   </div></section>;
 }
@@ -287,9 +296,17 @@ function ProjectPage({ project, content, locale }: { project: Project; content: 
       </section>)}
       <div className="contribution-list">{project.contributions.map((item, i) => <Reveal className="contribution-item" key={item.title} index={i}><span className="micro blue">{String(i + 1).padStart(2, "0")}</span><h3>{item.title}</h3><p>{item.text}</p></Reveal>)}</div>
     </div></section>
+    {project.gallery.length > 0 && <section className="section gallery-section"><div className="container">
+      <Reveal><Eyebrow>{work.gallery}</Eyebrow><h2>{work.galleryTitle}</h2></Reveal>
+      <div className="gallery-grid" data-count={project.gallery.length}>{project.gallery.map((item, i) => <Reveal key={item.src} index={i}><figure className="gallery-item"><a href={item.src} target="_blank" rel="noopener noreferrer"><Image src={item.src} alt={item.alt} width={1600} height={1000} sizes="(max-width: 760px) 90vw, 560px" /><span className="media-open">{work.mediaOpen}<span aria-hidden="true"> ↗</span></span></a><figcaption>{item.caption}</figcaption></figure></Reveal>)}</div>
+      <p className="context-note">{project.media.caption}</p>
+    </div></section>}
     <section className="section project-numbers dark"><div className="container"><Reveal><Eyebrow>{work.numbers}</Eyebrow><Metrics items={project.metrics} /><p className="numbers-note">{project.caveat}</p></Reveal></div></section>
     <section className="section stack-section"><div className="container split-layout"><Reveal><Eyebrow>{work.stack}</Eyebrow><h2>{work.stackTitle}</h2></Reveal><div>{project.stack.map((item, i) => <Reveal className="stack-item" key={item.title} index={i}><h3>{item.title}</h3><p>{item.text}</p></Reveal>)}</div></div></section>
-    <section className="section evolution-section"><div className="container"><Reveal><Eyebrow>{work.evolution}</Eyebrow><h2>{work.evolutionTitle}</h2></Reveal>
+    {project.business.length > 0 && <section className="section business-section"><div className="container"><Reveal><Eyebrow>{work.business}</Eyebrow><h2>{work.businessTitle}</h2></Reveal>
+      <dl className="business-grid">{project.business.map((item, i) => <div key={work.businessLabels[i]}><dt>{work.businessLabels[i]}</dt><dd>{item}</dd></div>)}</dl>
+    </div></section>}
+    <section className="section evolution-section"><div className="container"><Reveal><Eyebrow>{project.business.length > 0 ? work.evolution : work.evolution.replace("06", "05")}</Eyebrow><h2>{work.evolutionTitle}</h2></Reveal>
       <div className="evolution-list">{project.timeline.map((item, i) => <Reveal className="evolution-item" key={item.title} index={i}><p className="micro blue">{item.date}</p><h3>{item.title}</h3><p>{item.text}</p></Reveal>)}</div>
     </div></section>
     <section className="next-project dark"><div className="container"><Eyebrow>{work.next}</Eyebrow><a href={href(locale, `projects/${next.slug}`)}><span>{next.name}</span><span aria-hidden="true">↗</span></a><p>{next.subtitle}</p></div></section>

@@ -20,9 +20,9 @@ Esses documentos alimentam o site diretamente. Não é preciso alterar component
 | `hero` | Headline, introdução, botões e cinco marcos da trajetória |
 | `stats` | Quatro destaques da home |
 | `experience` | Quatro experiências principais, com três bullets cada; pesquisa em `items[1].related`, ao lado do San |
-| `work` | Introduções, seleção dos três projetos principais e rótulos dos estudos de caso |
-| `projects` | Quatro cases: abertura do resumo (`built`), parágrafos `executive`, papel, status, links rotulados, métricas, contribuições, mídia real, stack e evolução |
-| `explorations` | Smart Court e automação familiar: cartões iniciais, sem cases nem resultados inventados |
+| `work` | Introduções, seleção dos quatro projetos principais e rótulos dos estudos de caso |
+| `projects` | Cinco cases: abertura do resumo (`built`), parágrafos `executive`, papel, status, links rotulados, métricas, contribuições, mídia real, galeria (`gallery`), negócio (`business`), stack e evolução |
+| `explorations` | Outros projetos: sete cartões com estágio, texto curto, uma linha de negócio, uma de tecnologia e imagem opcional; sem cases nem resultados inventados |
 | `olympiads` | Seis entradas e distinção entre meta e conquista |
 | `recognition` | Bolsas, programas e treinamentos; O Globo temporariamente removido |
 | `story` | Introdução, resumo `overview` ao lado do retrato menor, foto da escola e capítulos da história |
@@ -51,7 +51,7 @@ Exemplo:
 }
 ```
 
-Listas podem crescer, mas devem manter a paridade entre idiomas. Os três destaques, por relevância, são Tsugrowth/EVER, San System — Sistema San e SOEL. A pesquisa é a origem do San, não um quarto destaque. Cada projeto principal tem quatro textos `star`, associados aos rótulos de situação, tarefa, ação e resultado/próximo passo. A composição mantém cinco marcos do hero e três métricas por projeto.
+Listas podem crescer, mas devem manter a paridade entre idiomas. Os quatro destaques, por relevância, são Tsugrowth/EVER, San System — Sistema San, INOVA e SOEL. A pesquisa é a origem do San, não um quinto destaque. Cada projeto principal tem quatro textos `star`, associados aos rótulos de situação, tarefa, ação e resultado/próximo passo. A composição mantém cinco marcos do hero e três métricas por projeto.
 
 Na home e em trabalho, experiências usam rolagem horizontal nativa, sem autoplay. Setas, toque, scrollbar e teclado permitem navegar. Cada cartão tem três bullets; pesquisa e San são cartões adjacentes e vinculados. Sem JavaScript, o conteúdo segue no HTML e pode ser rolado. O currículo usa grade, e a impressão expande todos os cartões.
 
@@ -73,6 +73,10 @@ Salvar os arquivos em `public/images/`. Os caminhos usados nos JSONs começam co
 
 - Cases: `projects[n].media`.
 - O case Tsugrowth usa somente o nome da empresa e duas frentes em `projects[n].workstreams`: operação comercial de cruzeiros (patrocínios e ferramenta interna de mensagens) e produto para varejo (EVER). Cada frente tem `title`, `status`, `description` e `contributions`; números comerciais não são resultados do EVER. Os demais cases mantêm `contributions` e uma lista `workstreams` vazia.
+- Galeria do case: `projects[n].gallery`, lista de `src`, `alt` e `caption`. Lista vazia esconde a seção. Usar somente telas com dados demonstrativos.
+- Negócio do case: `projects[n].business`, quatro frases na ordem de `work.businessLabels` (para quem, por que importa, modelo, estágio). Lista vazia esconde a seção (pesquisa).
+- Outros projetos: `explorations.items[n].image`; `src` vazio mostra o cartão sem imagem. Smart Court e Tsugrowth ficam sem telas, por confidencialidade.
+- Nos cartões da home, um projeto sem imagem mostra seus quatro `steps` como blocos.
 - Retrato: `story.portrait`.
 - Fotos da home: `storyInvite.photos[0..2]`. São três quadros de caderno de campo: pessoa, propósito e processo. Usar imagens verticais 4:5, pois a moldura recorta nessa proporção.
 - `src` vazio mantém a área pendente dos cases e não renderiza um retrato fictício.
@@ -86,11 +90,11 @@ Salvar os arquivos em `public/images/`. Os caminhos usados nos JSONs começam co
 ## Evidência, status e links para candidaturas
 
 - Cada case começa com **Executive summary / Resumo executivo**, usando `built` como abertura e três parágrafos `executive` para explicar problema, entrega, papel e estágio. A coluna lateral mantém papel e status. O antigo campo “Evidence” foi removido por pedido editorial; isso não remove a distinção factual entre entrega e plano.
-- Três projetos aparecem como trabalho selecionado. A pesquisa em IA está disponível como case complementar, não como quarto destaque.
+- Quatro projetos aparecem como trabalho selecionado. A pesquisa em IA está disponível como case complementar, não como quinto destaque.
 - URL base e canônica são `https://faustosantos.dev`. O domínio `faustosantos.vercel.app`, quando usado como endereço de deploy, não deve ser usado em links editoriais; a raiz `/` é inglês e `/pt/` é português.
 - Os repositórios não serão liberados. `links` agora é uma lista de `{ "label": "...", "url": "https://..." }`. Só há links quando existe um destino aprovado; lista vazia não renderiza bloco nem aviso de demonstração indisponível. Nunca publicar credenciais, dados de estudantes/escolas/clientes ou material confidencial.
 - O Sistema San usa a apresentação pública autorizada em `https://www.sistemasan.com.br/a16z-academy`. A imagem local é o painel real do diretor **com dados demonstrativos**, não evidência de resultados do piloto. O link “Abrir imagem completa” preserva a leitura dos detalhes.
-- A SOEL aponta para o Instagram e YouTube oficiais fornecidos por Fausto. O **Cometa Olímpico** é descrito sem inventar capa ou download. O ERP interno em Node.js/TypeScript existe e tem adoção variável por cargo; a próxima plataforma continua em preparação.
+- A SOEL aponta para o Instagram e YouTube oficiais fornecidos por Fausto. O **Cometa Olímpico** é descrito sem inventar capa ou download. O ERP interno em Node.js/TypeScript existe e tem adoção variável por cargo; a INOVA é uma plataforma separada, da qual a SOEL é parceira.
 - A Tsugrowth não publica o link do Notion, conforme pedido mais recente, nem interfaces internas. A pesquisa mantém o link para o documento original fornecido.
 - `media.src` vazio agora **não renderiza nada**: não existe “Project Archive” ou painel vazio. A captura real com dados demonstrativos do San é preservada.
 
@@ -124,7 +128,7 @@ O site é uma implementação funcional; a revisão factual e as autorizações 
 | --- | --- | --- |
 | SOEL: 4 mil ensinados | Correção explícita de Fausto; 15 mil era alcance e foi removido | Manter período e evidências atualizados |
 | SOEL: 35 voluntários, 9 times, ~50 processos, 4 parcerias | Correções atuais prevalecem sobre números divergentes da aplicação | Atualizar somente quando confirmados |
-| SOEL: tecnologia e estágio | ERP interno Node.js/TypeScript usado com frequência variável por cargo; próxima plataforma em preparação | Correção atual substitui “não existe ERP” e a versão anterior “ninguém usa”; não afirmar 120 usuários ou 20% de melhoria |
+| SOEL: tecnologia e estágio | ERP interno Node.js/TypeScript usado com frequência variável por cargo; INOVA como plataforma parceira | Correção atual substitui “não existe ERP” e a versão anterior “ninguém usa”; não afirmar 120 usuários ou 20% de melhoria |
 | SOEL: comunidades e programas | 4 comunidades, 241 membros, clubes, 4 mentorias; neurociência com 20 participantes e uma pós-graduanda | Não somar membros às pessoas ensinadas nem chamar 4 comunidades de 4 parcerias |
 | San: 15+ professores | Identificado como piloto, não escala ou ganho de aprendizagem | Data, uso ativo, quantidade de escolas e autorização para citar a rede |
 | San / SAM | Display “San System — Sistema San”; URLs preservadas | Revisar nome de marca futuramente, sem quebrar links |
@@ -142,7 +146,9 @@ O site é uma implementação funcional; a revisão factual e as autorizações 
 | Pensi / Prep | Evitadas datas e rankings divergentes | Período escolar, tamanho e seletividade da turma |
 | OBECON / Mendeleev / IA | Prata Top 20 / Top 9 Brasil / fase nacional Top 5% | IOAI e IEO continuam metas |
 | Prep | R$24 mil com dupla (~US$5 mil à época), 45 mil+ views em uma semana, 20+ indicações | Não atribuir fundraising coletivo como individual |
-| Smart Court | Cofundador: pesquisa, arquitetura, fluxos e ~40 telas; software em desenvolvimento | Demo 18/12/2026 é meta, não lançamento; nenhuma receita/modelo financeiro tratado como resultado |
+| Smart Court | Cofundador: pesquisa, arquitetura, fluxos e ~40 telas; software em desenvolvimento; sem telas nem detalhes novos | Resultado da demo prevista para 18/12/2026 não confirmado; data retirada do site |
+| INOVA | 88 aulas em 8 cursos, 9 trilhas, 23 universidades, conforme o site público em 27/12/2026; telas da versão em desenvolvimento com conta de demonstração | Atualizar números quando o site mudar; não publicar preço, datas de lançamento ou número de alunos sem confirmação |
+| Hermes, Jarvis OS, Gargalo, DeclaraClaro, PlateiaViva | Protótipos ou uso pessoal, com dados fictícios nas telas | Nunca apresentar como produto com clientes ou receita |
 | Automação familiar | Busca de produtos e cálculo de preços em desenvolvimento | Sem métricas de economia/receita inventadas |
 | Origem pessoal | Versão editorial conservadora | Escrever em primeira pessoa e aprovar detalhes familiares/pessoais |
 

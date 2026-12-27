@@ -1,7 +1,7 @@
 {
   "meta": {
     "home": "Fausto Santos — Construindo em educação, IA e negócios",
-    "description": "Construindo o San System, fluxos de IA na Tsugrowth e o próximo capítulo da SOEL. Educação, produto e operação, do Rio de Janeiro.",
+    "description": "Construindo o San System, a INOVA e fluxos de IA na Tsugrowth. Educação, produto e operação, do Rio de Janeiro.",
     "work": "Trabalhos selecionados",
     "story": "Minha história",
     "resume": "Currículo"
@@ -117,7 +117,7 @@
       "construo estrutura.",
       "Para mim e para os outros."
     ],
-    "description": "Hoje, meus materiais são tecnologia, educação e pessoas. Construo o San System para escolas públicas, fluxos de IA e o EVER na Tsugrowth, e o próximo capítulo da SOEL.",
+    "description": "Hoje, meus materiais são tecnologia, educação e pessoas. Construo o San System para escolas públicas, a INOVA para quem estuda para olimpíadas, e fluxos de IA e o EVER na Tsugrowth.",
     "primary": "Veja meu trabalho",
     "secondary": "Minha história",
     "trajectory": "Uma trajetória em construção",
@@ -213,7 +213,7 @@
         "bullets": [
           "Liderei 35 voluntários em nove times, passando da delegação de tarefas para resultados, responsabilidades semanais, onboarding e revisão cruzada.",
           "Criei cerca de 50 processos documentados, modelos de planilha de tarefas e documentação padronizada; organizei campanhas, materiais de ensino e quatro parcerias.",
-          "Ajudei a ensinar 4 mil estudantes e criar o Cometa Olímpico. Construí o ERP Node.js/TypeScript usado internamente, com adoção variável por cargo; a próxima plataforma segue em preparação."
+          "Ajudei a ensinar 4 mil estudantes e criar o Cometa Olímpico. Construí o ERP Node.js/TypeScript usado internamente, com adoção variável por cargo, e fundei a INOVA, plataforma de estudo que tem a SOEL como comunidade parceira."
         ],
         "related": {
           "name": "",
@@ -251,7 +251,7 @@
     "case": "Leia o estudo de caso",
     "pageEyebrow": "Trabalho / Experiência + projetos selecionados",
     "pageTitle": "Construir a organização.\nConstruir o sistema.",
-    "pageDescription": "Educação pública, IA e estratégia de produto. O que fiz, qual foi meu papel e o que cada projeto já permite afirmar.",
+    "pageDescription": "Educação pública, IA e estratégia de produto. Em cada projeto: o que construí, como a tecnologia funciona, para quem é e em que estágio está.",
     "steps": [
       "Entender",
       "Construir",
@@ -270,9 +270,9 @@
     "problem": "01 — O problema",
     "contribution": "02 — Minha contribuição",
     "numbers": "03 — Números em contexto",
-    "stack": "04 — Stack e estrutura",
+    "stack": "04 — Tecnologia",
     "stackTitle": "Como o sistema se sustenta.",
-    "evolution": "05 — Evolução do projeto",
+    "evolution": "06 — Evolução do projeto",
     "evolutionTitle": "O que aconteceu. O que vem depois.",
     "next": "Próximo projeto",
     "mediaOpen": "Abrir imagem completa",
@@ -283,7 +283,17 @@
       "Resultado / próximo passo"
     ],
     "researchStage": "Pesquisa → produto",
-    "researchLink": "Conheça a pesquisa de origem"
+    "researchLink": "Conheça a pesquisa de origem",
+    "gallery": "Por dentro do produto",
+    "galleryTitle": "Como está hoje.",
+    "business": "05 — Negócio",
+    "businessTitle": "Para quem é e como se sustenta.",
+    "businessLabels": [
+      "Para quem",
+      "Por que importa",
+      "Modelo",
+      "Estágio"
+    ]
   },
   "projects": [
     {
@@ -342,7 +352,7 @@
         },
         {
           "title": "Conectar currículo, horários e planejamento",
-          "text": "Construí fluxos por papel, grade e uma jornada de seis etapas para o professor: contexto, tempos disponíveis, objetivos, tipos de sessão, outlines semanais e revisão. Validações evitam reservas sobrepostas; coordenação e direção têm responsabilidades próprias de revisão e acompanhamento."
+          "text": "Construí fluxos por papel, grade e uma jornada de seis etapas para o professor: contexto, tempos disponíveis, objetivos, tipos de sessão, outlines semanais e revisão. A grade parte da matriz curricular publicada e pode ser exportada em planilha. Validações evitam reservas sobrepostas; coordenação e direção têm responsabilidades próprias de revisão e acompanhamento."
         },
         {
           "title": "Transformar livros em contexto estruturado",
@@ -386,7 +396,7 @@
         {
           "date": "Hoje",
           "title": "Piloto na rede pública",
-          "text": "Piloto na rede municipal do Rio, reunindo feedback operacional antes da expansão."
+          "text": "Piloto na rede municipal do Rio, reunindo feedback operacional antes da expansão. Trabalho recente: guias de primeiro uso por cargo e a jornada de planejamento em seis etapas."
         },
         {
           "date": "2027 · objetivo",
@@ -405,15 +415,38 @@
         "O professor consulta necessidades da turma e dos estudantes, seleciona tempos da grade, define objetivos e prepara um plano semanal para revisão. Coordenação e direção têm visões próprias para acompanhar, aprovar e organizar. O sistema combina processamento determinístico de avaliações com contexto curricular e materiais estruturados.",
         "Construí a plataforma TypeScript/Vue/Node e a pipeline que organiza PDFs didáticos municipais em JSON pedagógico validado. A apresentação pública mostra telas reais com dados demonstrativos. O piloto com 15+ professores é escopo informado, não ganho de aprendizagem medido; o ciclo completo de personalização segue em desenvolvimento e validação."
       ],
-      "workstreams": []
+      "workstreams": [],
+      "gallery": [
+        {
+          "src": "/images/sistema-san-coordenador.webp",
+          "alt": "Painel do coordenador no San com situação das turmas e gráficos de avaliação, dados demonstrativos",
+          "caption": "Visão da coordenação: quais turmas estão sem cronograma, metas ou metodologia, ao lado das avaliações."
+        },
+        {
+          "src": "/images/sistema-san-avaliacoes.webp",
+          "alt": "Gráficos de avaliação no San por nível, componente e turma, dados demonstrativos",
+          "caption": "Relatórios de avaliação: níveis, componentes e evolução ao longo do ano."
+        },
+        {
+          "src": "/images/sistema-san-grade.webp",
+          "alt": "Editor de grade horária semanal no San com matérias por dia e tempo, dados demonstrativos",
+          "caption": "Editor de grade: a matriz publicada vira uma semana de aulas, com pausas e professores."
+        }
+      ],
+      "business": [
+        "Redes públicas de ensino. Na escola, quem usa são professores, coordenadores e diretores; a rede acompanha o conjunto.",
+        "Os dados de avaliação já existem e dão trabalho para coletar. O San os torna úteis no planejamento que o professor já precisa fazer.",
+        "Software para a instituição, não vendido ao professor individualmente. Não há preço nem contrato comercial anunciado.",
+        "Piloto em uma rede municipal. Próximo passo: medir uso e impacto antes de expandir."
+      ]
     },
     {
       "slug": "soel",
       "name": "SOEL",
-      "badge": "Iniciativa ativa · próxima plataforma em preparo",
+      "badge": "Iniciativa ativa · parceira da INOVA",
       "role": "Fundador · liderança e tecnologia",
       "period": "Jan 2025 — hoje",
-      "status": "Em desenvolvimento · iniciativa ativa; ERP interno em uso; próxima plataforma em preparação",
+      "status": "Em desenvolvimento · iniciativa ativa; ERP interno em uso; plataforma parceira INOVA em construção",
       "built": "Fundei a SOEL para transformar oportunidades acadêmicas em um caminho que estudantes realmente consigam percorrer. Lidero pessoas, programas de aprendizagem e sistemas internos: 35 voluntários, nove times, cerca de 50 processos documentados e quatro parcerias.",
       "links": [
         {
@@ -425,13 +458,13 @@
           "url": "https://www.youtube.com/@projetosoel/featured"
         }
       ],
-      "summary": "Construí uma comunidade educacional e sua operação: onboarding, mentorias, clubes, campanhas e ERP em Node.js/TypeScript. A próxima plataforma está em preparação.",
+      "summary": "Construí uma comunidade educacional e sua operação: onboarding, mentorias, clubes, campanhas e ERP em Node.js/TypeScript. Hoje a SOEL é a comunidade parceira da INOVA.",
       "subtitle": "Pessoas primeiro. Sistemas para ensinar, liderar e encontrar a próxima oportunidade.",
       "steps": [
         "Pessoas",
         "Processos documentados",
         "Materiais de ensino",
-        "Próxima plataforma · em preparo"
+        "Parceria com a INOVA"
       ],
       "metrics": [
         {
@@ -450,11 +483,11 @@
       "tags": [
         "Gestão de voluntários",
         "50 processos documentados",
-        "TypeScript · plataforma em preparo"
+        "TypeScript · ERP interno"
       ],
       "problemTitle": "Acesso não se sustenta\nsó com uma boa aula.",
       "problem": "A SOEL apoia estudantes da escola pública no caminho até as olimpíadas. Sustentar uma organização voluntária de ensino também exige lideranças, responsabilidades claras, documentação e rotinas.",
-      "caveat": "4 mil estudantes ensinados não são o mesmo que os 241 membros das comunidades ou alcance online. O ERP interno existe e tem adoção desigual; a próxima plataforma segue em desenvolvimento.",
+      "caveat": "4 mil estudantes ensinados não são o mesmo que os 241 membros das comunidades ou alcance online. O ERP interno existe e tem adoção desigual; a INOVA é uma plataforma separada, ainda em desenvolvimento.",
       "contributionTitle": "O trabalho por trás da comunidade.",
       "contributions": [
         {
@@ -474,8 +507,8 @@
           "text": "Ensino líderes a usar Claude, skills reutilizáveis e integrações MCP, além de transformar notas de reunião em informação utilizável com Granola. O objetivo é automatizar preparação e documentação repetitivas, mantendo a responsabilidade humana."
         },
         {
-          "title": "Site, ERP interno e próxima plataforma",
-          "text": "Construí o site e um ERP em Node.js/TypeScript para a organização interna. A adoção varia por cargo: alguns usam com frequência, outros pontualmente. Essas lições orientam a próxima plataforma, sem apresentar uma ferramenta interna como produto público concluído."
+          "title": "Site, ERP interno e o caminho até a INOVA",
+          "text": "Construí o site e um ERP em Node.js/TypeScript para a organização interna. A adoção varia por cargo: alguns usam com frequência, outros pontualmente. Essas lições orientam a INOVA, plataforma de estudo que fundei e que tem a SOEL como comunidade parceira."
         }
       ],
       "media": {
@@ -486,7 +519,7 @@
       "stack": [
         {
           "title": "Node.js + TypeScript",
-          "text": "Site e ERP interno, com a próxima plataforma em preparação."
+          "text": "Site e ERP interno, usado para organizar pessoas, tarefas e documentos."
         },
         {
           "title": "Claude + skills + MCP",
@@ -516,21 +549,28 @@
         {
           "date": "Hoje",
           "title": "Operar e ensinar",
-          "text": "Operar a iniciativa e preparar a próxima plataforma TypeScript."
+          "text": "Operar a iniciativa e levar sua experiência de ensino para a parceria com a INOVA."
         }
       ],
       "star": [
         "O ensino voluntário precisava de mais estrutura que tarefas isoladas.",
         "Tornar onboarding, campanhas e entregas semanais repetíveis.",
         "Padronizei cerca de 50 processos em nove times e criei materiais de ensino.",
-        "4 mil ensinados e quatro parcerias; próxima plataforma em preparo."
+        "4 mil ensinados e quatro parcerias; agora comunidade parceira da INOVA."
       ],
       "executive": [
         "A SOEL conecta estudantes a olimpíadas, pesquisa, estágios e summer programs. Quatro comunidades reúnem 241 estudantes, com clubes e quatro programas de mentoria. O trabalho mais amplo de ensino soma 4 mil estudantes ensinados — medida diferente de membros das comunidades ou alcance em redes.",
-        "Meu trabalho inclui recrutar e integrar voluntários, formar líderes, desenhar campanhas, padronizar documentação e construir o site e o ERP em Node.js/TypeScript. Alguns cargos usam o ERP com frequência; outros, pontualmente. Preparo a próxima plataforma enquanto desenvolvo a própria organização.",
+        "Meu trabalho inclui recrutar e integrar voluntários, formar líderes, desenhar campanhas, padronizar documentação e construir o site e o ERP em Node.js/TypeScript. Alguns cargos usam o ERP com frequência; outros, pontualmente. Em paralelo, fundei a INOVA, plataforma de estudo separada que tem a SOEL como comunidade parceira.",
         "Uma lição central: software sozinho não resolve engajamento voluntário. Passei a trabalhar com resultados claros, responsabilidades semanais e desenvolvimento de lideranças, incluindo treinamento em IA para reduzir trabalho repetitivo."
       ],
-      "workstreams": []
+      "workstreams": [],
+      "gallery": [],
+      "business": [
+        "Estudantes de escola pública que querem chegar a olimpíadas, pesquisa e programas de férias, e os voluntários que ensinam.",
+        "Muitos estudantes não sabem que o caminho existe. A SOEL oferece orientação, comunidade e gente que já passou por ele.",
+        "Operação de voluntários, com quatro parcerias formais. O recurso escasso é o tempo das pessoas, por isso processo importa.",
+        "Ativa desde janeiro de 2025, com 35 voluntários em nove times."
+      ]
     },
     {
       "slug": "tsugrowth",
@@ -664,6 +704,13 @@
             }
           ]
         }
+      ],
+      "gallery": [],
+      "business": [
+        "Frente de cruzeiros: marcas que buscam patrocínio e o time comercial. Frente de varejo: promotores, supervisores e equipes centrais.",
+        "As propostas ficam mais rápidas e consistentes. Na loja, um problema de campo ganha responsável e prazo.",
+        "A IA prepara; as pessoas decidem. O gerente nacional valida as propostas, e a CEO define preço e negociação.",
+        "Fluxo de patrocínios em uso, com apoio a três parcerias fechadas. EVER e a ferramenta de mensagens estão em desenvolvimento."
       ]
     },
     {
@@ -776,7 +823,158 @@
         "Revisei 20+ artigos, entrevistei oito profissionais e concebi um método que conecta diagnóstico, currículo e contexto de ensino. O protótipo tornou o método concreto para professores; o San System virou o produto para desenvolvê-lo em um fluxo escolar.",
         "Apresentei a pesquisa na ABRIC, recebendo Melhor Projeto em Sociolinguística, e a submeti à FEBRACE e ao Prêmio Jovem Cientista. Essas submissões são diferentes de premiações. A pesquisa não estabelece ganho causal de aprendizagem nem implantação nacional concluída."
       ],
-      "workstreams": []
+      "workstreams": [],
+      "gallery": [],
+      "business": []
+    },
+    {
+      "slug": "inova",
+      "name": "INOVA",
+      "badge": "Em desenvolvimento · site público no ar",
+      "role": "Fundador · produto e tecnologia",
+      "period": "Set 2026 — hoje",
+      "status": "Em desenvolvimento · aulas abertas e diagnóstico no ar; contas ainda não abertas",
+      "built": "Fundei a INOVA para dar ao estudante um só lugar para se preparar para olimpíadas científicas e para estudar fora. Ela responde a uma pergunta simples todos os dias: o que eu estudo agora?",
+      "links": [
+        {
+          "label": "Conhecer a INOVA",
+          "url": "https://inova-classroom.vercel.app"
+        }
+      ],
+      "summary": "Plataforma de estudo para olimpíadas científicas e para estudar fora: aulas, questões, simulados e um plano que se ajusta a cada estudante.",
+      "subtitle": "Do “por onde eu começo?” a um próximo passo claro, todos os dias.",
+      "steps": [
+        "Diagnóstico",
+        "Plano do dia",
+        "Prática e revisão",
+        "Prova ou candidatura"
+      ],
+      "metrics": [
+        {
+          "value": "88",
+          "label": "aulas escritas em 8 cursos"
+        },
+        {
+          "value": "9",
+          "label": "trilhas de estudo, divididas em partes pequenas"
+        },
+        {
+          "value": "23",
+          "label": "universidades com dados oficiais"
+        }
+      ],
+      "tags": [
+        "Next.js · TypeScript",
+        "PostgreSQL · Prisma",
+        "IA com revisão humana"
+      ],
+      "problemTitle": "Material bom existe.\nO que falta é o caminho.",
+      "problem": "Quem decide tentar uma olimpíada encontra provas antigas, vídeos soltos e dicas espalhadas. Estudar fora acrescenta prazos, redações e universidades para comparar. A INOVA organiza tudo isso em passos pequenos, que cabem no tempo do estudante.",
+      "caveat": "Os números descrevem o conteúdo do site público em dezembro de 2026, não alunos nem resultados. A INOVA não promete medalha nem aprovação. Aulas preparadas com ajuda de IA ficam sinalizadas até a revisão de uma pessoa.",
+      "contributionTitle": "Da primeira aula a uma rotina completa de estudo.",
+      "contributions": [
+        {
+          "title": "Transformar o edital em caminho",
+          "text": "Organizei cada matéria em trilhas com partes pequenas. Cada parte segue a mesma ordem: aprender, fixar com flashcards, praticar e fazer a avaliação."
+        },
+        {
+          "title": "Decidir o que estudar hoje",
+          "text": "Construí um plano que usa o objetivo, o tempo disponível e o desempenho do estudante para sugerir a próxima tarefa. As questões erradas voltam para revisão."
+        },
+        {
+          "title": "Fazer o erro ensinar",
+          "text": "Quando a resposta está errada, a tela compara com a certa e explica onde o raciocínio mudou. O modo foco esconde o menu e deixa só a tarefa e o relógio."
+        },
+        {
+          "title": "Apoiar a candidatura para fora",
+          "text": "Reuni universidades com dados oficiais, redações com histórico de versões e uma central de oportunidades no mesmo lugar da rotina de estudo."
+        },
+        {
+          "title": "Proteger estudantes jovens",
+          "text": "Defini idade mínima de 13 anos e deixei de fora chat aberto e fórum. A IA nunca publica conteúdo sozinha: uma pessoa aprova."
+        }
+      ],
+      "media": {
+        "src": "/images/inova-inicio.webp",
+        "alt": "Início do estudante na INOVA com sequência de estudo, meta do dia e próxima tarefa, conta de demonstração",
+        "caption": "Versão em desenvolvimento da INOVA com conta de demonstração. O site público pode estar diferente; as contas ainda não abriram."
+      },
+      "stack": [
+        {
+          "title": "Next.js · React · TypeScript",
+          "text": "Site e área do estudante, pensados para computador e celular."
+        },
+        {
+          "title": "Node.js · Prisma · PostgreSQL",
+          "text": "O servidor guarda os dados de estudo em banco relacional e confere cada pedido. O login usa um serviço especializado."
+        },
+        {
+          "title": "IA com limites e testes automáticos",
+          "text": "O uso de IA tem orçamento e créditos, para o custo não crescer sem ninguém ver. Testes automáticos conferem o sistema antes de uma mudança ir ao ar."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Set 2026",
+          "title": "Início do desenvolvimento",
+          "text": "Primeira versão da plataforma, a partir do que aprendi na SOEL."
+        },
+        {
+          "date": "Dez 2026",
+          "title": "Site público no ar",
+          "text": "Aulas introdutórias, um diagnóstico curto e um guia de olimpíadas, sem cadastro."
+        },
+        {
+          "date": "Hoje",
+          "title": "Revisar e melhorar",
+          "text": "Melhorando a área de estudo e revisando aulas antes de abrir as contas."
+        },
+        {
+          "date": "Próximo · meta",
+          "title": "Abrir para os primeiros estudantes",
+          "text": "Aprender com o uso real antes de crescer. É um próximo passo, não um resultado alcançado."
+        }
+      ],
+      "star": [
+        "A preparação para olimpíadas e para estudar fora está espalhada em muitos lugares.",
+        "Dar a cada estudante um próximo passo claro, que caiba no seu tempo.",
+        "Construí aulas, trilhas, prática, plano do dia e apoio à candidatura em uma só plataforma.",
+        "Site público no ar com 88 aulas escritas; abrir as contas é o próximo passo."
+      ],
+      "executive": [
+        "A INOVA reúne aulas, banco de questões, simulados, trilhas e um plano que se ajusta ao desempenho. Para quem vai se candidatar fora, acrescenta universidades, redações e oportunidades.",
+        "Lidero produto e tecnologia: o que o estudante vê, como o método de estudo funciona, o sistema por trás e as regras para usar IA com segurança. A SOEL, comunidade de estudantes e voluntários que fundei, é parceira do projeto.",
+        "O site público já oferece aulas abertas e diagnóstico sem cadastro. As contas ainda não abriram, então não há número de alunos nem resultado de aprendizagem para apresentar."
+      ],
+      "workstreams": [],
+      "gallery": [
+        {
+          "src": "/images/inova-trilhas.webp",
+          "alt": "Trilha de estudo da INOVA para a olimpíada de química com partes e progresso, conta de demonstração",
+          "caption": "Trilhas: a matéria dividida em partes, com o progresso e onde continuar."
+        },
+        {
+          "src": "/images/inova-etapas.webp",
+          "alt": "Página de um assunto na INOVA com as etapas aprender, fixar, praticar e avaliar",
+          "caption": "Dentro de uma parte: aprender, fixar, praticar e avaliar, sempre nessa ordem."
+        },
+        {
+          "src": "/images/inova-correcao.webp",
+          "alt": "Tela de resposta da INOVA comparando a alternativa marcada com a correta e explicando o motivo",
+          "caption": "O erro vira explicação: o que você marcou, o que era certo e por quê."
+        },
+        {
+          "src": "/images/inova-foco.webp",
+          "alt": "Modo foco da INOVA com relógio em contagem regressiva e a tarefa atual",
+          "caption": "Modo foco: uma tarefa e um relógio, sem o menu."
+        }
+      ],
+      "business": [
+        "Estudantes a partir de 13 anos que se preparam para olimpíadas científicas ou para estudar fora, e as famílias que apoiam.",
+        "Uma boa preparação ainda depende demais de conhecer as pessoas certas. A parte gratuita cobre a rotina inteira de estudo, não uma amostra.",
+        "Estudar é gratuito. Uma assinatura planejada acrescenta só a ajuda de IA, como explicar erros e analisar redações. Não há preço publicado e nada é cobrado hoje.",
+        "Antes do lançamento: site público no ar, contas não abertas e nenhuma receita."
+      ]
     }
   ],
   "olympiads": {
@@ -908,7 +1106,7 @@
         "date": "Hoje",
         "label": "Negócios · próximos passos",
         "title": "Continuar construindo. Perguntar melhor.",
-        "text": "Na Tsugrowth, trabalho com propostas apoiadas por IA, EVER e ferramentas internas. Quero aprender a testar decisões antes que custem tempo ou confiança da equipe: entender o problema, construir, medir e ajustar. Os materiais mudaram, mas continuo querendo criar a estrutura para as pessoas avançarem.",
+        "text": "Na Tsugrowth, trabalho com propostas apoiadas por IA, EVER e ferramentas internas. Na INOVA, transformo o que aprendi com a SOEL em uma plataforma de estudo. Quero aprender a testar decisões antes que custem tempo ou confiança da equipe: entender o problema, construir, medir e ajustar. Os materiais mudaram, mas continuo querendo criar a estrutura para as pessoas avançarem.",
         "note": "IEO e IOAI seguem como objetivos. O próximo capítulo não é uma conquista concluída."
       }
     ],
@@ -954,20 +1152,95 @@
     "back": "Voltar ao início"
   },
   "explorations": {
-    "eyebrow": "Na bancada",
-    "title": "Ideias iniciais. Sem disfarçar o estágio.",
+    "eyebrow": "Outros projetos",
+    "title": "Projetos menores. Sem disfarçar o estágio.",
+    "businessLabel": "Negócio",
+    "techLabel": "Tecnologia",
+    "mediaOpen": "Abrir imagem completa",
     "items": [
       {
         "name": "Smart Court",
         "role": "Cofundador · produto e tecnologia",
         "status": "Em desenvolvimento · pesquisa, design e primeiros testes",
-        "text": "Cocrio um produto de inteligência para arenas de pickleball. Já existem pesquisa, arquitetura, fluxos priorizados e cerca de 40 telas desenhadas; a visão computacional está em desenvolvimento. A demo prevista para 18 de dezembro de 2026 é meta, não produto lançado."
+        "text": "Cocrio um produto de inteligência para arenas de pickleball. Já existem pesquisa, arquitetura, fluxos priorizados e cerca de 40 telas desenhadas. Não é um produto lançado.",
+        "business": "Para arenas de pickleball.",
+        "tech": "Visão computacional, em desenvolvimento.",
+        "image": {
+          "src": "",
+          "alt": ""
+        }
       },
       {
         "name": "Automação do negócio familiar",
         "role": "Desenho de fluxo e desenvolvimento",
         "status": "Em desenvolvimento · fluxo em construção",
-        "text": "Transformo a busca manual de produtos e o cálculo de preços em um fluxo automatizado para o negócio do meu pai. Não são afirmados economia, receita ou implantação concluída."
+        "text": "Transformo a busca manual de produtos e o cálculo de preços em um fluxo automatizado para o negócio do meu pai. Não são afirmados economia, receita ou implantação concluída.",
+        "business": "Menos trabalho manual para achar produtos e calcular preços.",
+        "tech": "Automação da busca e do cálculo de preços.",
+        "image": {
+          "src": "",
+          "alt": ""
+        }
+      },
+      {
+        "name": "Hermes",
+        "role": "Projeto de hackathon",
+        "status": "Protótipo · loja fictícia",
+        "text": "Assistente de vendas por conversa para lojas virtuais, feito para o hackathon “Agents for Commerce”. Recomenda produtos e simula a recuperação de carrinhos abandonados.",
+        "business": "Ajuda a loja a atender e vender a qualquer hora.",
+        "tech": "Next.js, TypeScript e PostgreSQL. As recomendações seguem regras fixas.",
+        "image": {
+          "src": "",
+          "alt": ""
+        }
+      },
+      {
+        "name": "Jarvis OS",
+        "role": "Criador e usuário",
+        "status": "Uso pessoal · não está à venda",
+        "text": "Meu painel pessoal de rotina, projetos, metas, agenda e notas, em um só lugar. Também coordena os agentes de IA que me ajudam a trabalhar.",
+        "business": "Um laboratório pessoal: as ideias são testadas primeiro na minha rotina.",
+        "tech": "JavaScript e Preact, com os dados em arquivos simples no meu computador.",
+        "image": {
+          "src": "/images/jarvis-hoje.webp",
+          "alt": "Painel do dia no Jarvis OS com dados fictícios de demonstração"
+        }
+      },
+      {
+        "name": "Gargalo",
+        "role": "Produto e desenvolvimento",
+        "status": "Protótipo · sem clientes nem cobrança",
+        "text": "Um link de diagnóstico para consultores. O cliente responde em poucos minutos e vê onde perde tempo e dinheiro em cada etapa do trabalho.",
+        "business": "O consultor recebe o contato, o relatório e as mensagens de retorno.",
+        "tech": "Node.js e SQLite, sem pacotes externos.",
+        "image": {
+          "src": "/images/gargalo-painel.webp",
+          "alt": "Painel do Gargalo com contatos fictícios"
+        }
+      },
+      {
+        "name": "DeclaraClaro",
+        "role": "Produto e desenvolvimento",
+        "status": "Protótipo · não transmite a declaração",
+        "text": "Ajuda a preparar o imposto de renda: lista de documentos, comparação dos dois modelos, avisos e um roteiro para preencher.",
+        "business": "Para pessoas físicas e para contadores que precisam reunir documentos.",
+        "tech": "Os dados ficam no aparelho da pessoa; os documentos para o contador vão criptografados.",
+        "image": {
+          "src": "/images/declaraclaro-inicio.webp",
+          "alt": "Página inicial do DeclaraClaro com calculadora do imposto de renda"
+        }
+      },
+      {
+        "name": "PlateiaViva",
+        "role": "Produto e desenvolvimento",
+        "status": "Protótipo · ainda não usado em evento real",
+        "text": "A plateia vota, pergunta e avalia a palestra pelo celular, enquanto o telão atualiza ao vivo.",
+        "business": "O palestrante sai com os contatos e um relatório da palestra.",
+        "tech": "Atualização ao vivo e gerador próprio de QR code.",
+        "image": {
+          "src": "/images/plateiaviva-telao.webp",
+          "alt": "Telão do PlateiaViva com enquete ao vivo e votos simulados"
+        }
       }
     ]
   }

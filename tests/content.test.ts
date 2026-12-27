@@ -18,7 +18,7 @@ test("English and Portuguese documents have identical keys and collection length
   assert.deepEqual(shape(pt), shape(en));
 });
 
-test("all 16 localized page URLs are unique and resolve to the original route", () => {
+test("all 18 localized page URLs are unique and resolve to the original route", () => {
   const paths = new Set<string>();
   for (const { segments } of staticRoutes()) {
     const route = resolveRoute(segments);
@@ -30,7 +30,7 @@ test("all 16 localized page URLs are unique and resolve to the original route", 
       paths.add(path);
     }
   }
-  assert.equal(paths.size, 16);
+  assert.equal(paths.size, 18);
   assert.equal(href("en"), "/");
   assert.equal(href("pt"), "/pt/");
 });
@@ -65,7 +65,7 @@ test("project identities and metrics remain consistent across languages", () => 
   assert.deepEqual(pt.projects.map((project) => project.slug), en.projects.map((project) => project.slug));
   assert.deepEqual(pt.stats.map((stat) => stat.value), ["US$5 mi", "14 mil", "4 mil", "Top 20"]);
   assert.deepEqual(en.stats.map((stat) => stat.value), ["US$5M", "14K", "4K", "Top 20"]);
-  assert.equal(new Set(en.projects.map((p) => p.slug)).size, 4);
+  assert.equal(new Set(en.projects.map((p) => p.slug)).size, 5);
   for (const locale of ["en", "pt"] as const) {
     const content = getContent(locale);
     assert.equal(content.hero.milestones.length, 5);
@@ -77,7 +77,7 @@ test("project identities and metrics remain consistent across languages", () => 
     for (const project of content.projects) {
       assert.match(project.slug, /^[a-z0-9-]+$/);
       assert.equal(project.metrics.length, 3);
-      assert.equal(project.contributions.length + project.workstreams.reduce((total, front) => total + front.contributions.length, 0), { "sistema-san": 5, soel: 5, tsugrowth: 6, research: 4 }[project.slug]);
+      assert.equal(project.contributions.length + project.workstreams.reduce((total, front) => total + front.contributions.length, 0), { "sistema-san": 5, soel: 5, tsugrowth: 6, research: 4, inova: 5 }[project.slug]);
       assert.ok(project.built.trim());
       assert.equal(project.executive.length, 3);
       assert.ok(project.status.trim());
@@ -147,15 +147,16 @@ test("construction copy, story photos and opening sequence are complete in both 
   }
 });
 
-test("the selected portfolio prioritizes three builds and flags unfinished products", () => {
+test("the selected portfolio prioritizes four builds and flags unfinished products", () => {
   for (const locale of ["en", "pt"] as const) {
     const content = getContent(locale);
     assert.equal(content.work.caseLabel.length > 0, true);
     assert.equal(content.work.built.length > 0, true);
     assert.equal("evidence" in content.work, false);
     assert.equal(content.work.links.length > 0, true);
-    assert.deepEqual(content.projects.filter((project) => project.slug !== "research").map((project) => project.slug).sort(), ["sistema-san", "soel", "tsugrowth"].sort());
+    assert.deepEqual(content.projects.filter((project) => project.slug !== "research").map((project) => project.slug).sort(), ["inova", "sistema-san", "soel", "tsugrowth"].sort());
     assert.ok(content.projects.find((project) => project.slug === "sistema-san")!.status.toLowerCase().includes(locale === "en" ? "work in progress" : "em desenvolvimento"));
+    assert.ok(content.projects.find((project) => project.slug === "inova")!.status.toLowerCase().includes(locale === "en" ? "work in progress" : "em desenvolvimento"));
     assert.ok(content.projects.find((project) => project.slug === "tsugrowth")!.status.toLowerCase().includes(locale === "en" ? "work in progress" : "em desenvolvimento"));
     assert.ok(content.projects.find((project) => project.slug === "soel")!.status.toLowerCase().includes(locale === "en" ? "work in progress" : "em desenvolvimento"));
     assert.match(content.projects.find((project) => project.slug === "tsugrowth")!.caveat, /R\$30M|R\$ 30M/);
@@ -170,14 +171,39 @@ test("latest corrections distinguish delivered work, reach, pipeline and future 
     assert.match(content.recognition.items[2].description, /90%/);
     assert.match(content.experience.items[1].related.date, /2025/);
     assert.match(content.experience.items[1].related.bullets[2], /FEBRACE.*Prêmio Jovem Cientista/);
-    assert.equal(content.explorations.items.length, 2);
+    assert.equal(content.explorations.items.length, 7);
     assert.match(content.explorations.items[0].role, /Co-founder|Cofundador/);
-    for (const item of content.explorations.items) assert.match(item.status, /Work in Progress|Em desenvolvimento/);
+    for (const item of content.explorations.items) {
+      assert.match(item.status, /Work in Progress|Em desenvolvimento|Prototype|Protótipo|Personal use|Uso pessoal/);
+      assert.ok(item.business.trim() && item.tech.trim());
+      if (item.image.src) {
+        assert.ok(item.image.alt.trim());
+        assert.ok(statSync(join(process.cwd(), "public", item.image.src)).size < 350_000);
+      }
+    }
+    assert.equal(content.explorations.items[0].image.src, "", "Smart Court screens are confidential");
     for (const project of content.projects.filter((project) => project.slug !== "research")) assert.equal(project.star.length, 4);
     assert.match(content.projects[2].metrics[1].label, /not active users|não usuários ativos/);
     assert.match(content.experience.items[0].bullets[1], /56.*261.*12/);
     assert.match(content.experience.items[3].bullets[1], /24.*000|24 mil/);
     assert.match(content.experience.items[3].bullets[2], /45.*20/);
+  }
+});
+
+test("every product describes its business and shows only optimized, captioned screens", () => {
+  for (const content of [en, pt]) {
+    for (const project of content.projects) {
+      assert.equal(project.business.length, project.slug === "research" ? 0 : content.work.businessLabels.length);
+      for (const screen of project.gallery) {
+        assert.ok(screen.alt.trim() && screen.caption.trim());
+        assert.ok(statSync(join(process.cwd(), "public", screen.src)).size < 350_000);
+      }
+    }
+    assert.equal(content.projects[2].gallery.length, 0, "Tsugrowth internal screens are confidential");
+    const inova = content.projects[4];
+    assert.match(inova.media.caption, /demonstration account|conta de demonstração/);
+    assert.match(inova.business[2], /No price is published|Não há preço publicado/);
+    assert.match(inova.caveat, /does not promise|não promete/);
   }
 });
 

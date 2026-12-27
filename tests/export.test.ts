@@ -56,7 +56,7 @@ test("production export includes social image, crawler files and a real 404 page
   assert.equal(png.readUInt32BE(16), 1200);
   assert.equal(png.readUInt32BE(20), 630);
   const sitemap = readFileSync(join(process.cwd(), "out", "sitemap.xml"), "utf8");
-  assert.equal((sitemap.match(/<loc>/g) ?? []).length, 16);
+  assert.equal((sitemap.match(/<loc>/g) ?? []).length, 18);
 });
 
 test("construction home includes nonblocking opening, story invitation and original F branding", { skip: !exported }, () => {
@@ -82,6 +82,7 @@ test("masonry appears once per editorial page and never on the resume", { skip: 
     { path: "work", count: 1 },
     { path: "story", count: 1 },
     { path: "projects/sistema-san", count: 1 },
+    { path: "projects/inova", count: 1 },
     { path: "projects/soel", count: 1 },
     { path: "projects/tsugrowth", count: 1 },
     { path: "projects/research", count: 1 },
@@ -109,29 +110,29 @@ test("the home connects the construction story to projects and includes the mate
   }
 });
 
-test("the English root and Portuguese /pt export the three featured projects", { skip: !exported }, () => {
+test("the English root and Portuguese /pt export the four featured projects", { skip: !exported }, () => {
   const english = htmlFor(href("en"));
   const portuguese = htmlFor(href("pt"));
   assert.match(english, /<html lang="en"/);
   assert.match(portuguese, /<html lang="pt-BR"/);
-  assert.equal((english.match(/class="project-card"/g) ?? []).length, 3);
-  assert.equal((portuguese.match(/class="project-card"/g) ?? []).length, 3);
+  assert.equal((english.match(/class="project-card"/g) ?? []).length, 4);
+  assert.equal((portuguese.match(/class="project-card"/g) ?? []).length, 4);
   assert.ok(english.includes("Research behind San System"));
   assert.ok(portuguese.includes("Pesquisa por trás do San System"));
   for (const html of [english, portuguese]) {
     const cards = html.match(/<h3><a href="[^"]*projects\/([^/]+)\//g) ?? [];
-    assert.deepEqual(cards.slice(-3).map((card) => card.match(/projects\/([^/]+)/)![1]), ["tsugrowth", "sistema-san", "soel"]);
+    assert.deepEqual(cards.slice(-4).map((card) => card.match(/projects\/([^/]+)/)![1]), ["tsugrowth", "sistema-san", "inova", "soel"]);
     assert.match(html, /class="experience-track" role="region"/);
     assert.equal((html.match(/class="experience-card(?: research-foundation)?"/g) ?? []).length, 5);
     assert.equal((html.match(/class="experience-bullets"/g) ?? []).length, 5);
-    assert.equal((html.match(/class="exploration-card"/g) ?? []).length, 2);
+    assert.equal((html.match(/class="exploration-card"/g) ?? []).length, 7);
     assert.doesNotMatch(html, /autoplay|Top 45|15K\+|nonprofit|Python/);
   }
 });
 
 test("every case opens with an executive summary, role and status, without empty archives or evidence labels", { skip: !exported }, () => {
   for (const locale of ["en", "pt"] as const) {
-    for (const project of ["soel", "sistema-san", "tsugrowth", "research"]) {
+    for (const project of ["soel", "sistema-san", "tsugrowth", "inova", "research"]) {
       const html = htmlFor(href(locale, `projects/${project}`));
       const overview = html.indexOf('class="case-overview"');
       const problem = html.indexOf('class="section problem-section"');
@@ -143,13 +144,15 @@ test("every case opens with an executive summary, role and status, without empty
       assert.match(html, /class="wheelbarrow-delivery"/);
       assert.match(html, /class="opening project-opening" hidden=""/);
       assert.doesNotMatch(html, />Evidence<|>Evidência<|Project archive|Project Archive|Arquivo do projeto|No public demonstration|Nenhuma demonstração pública|media-pending|media-placeholder/);
-      if (project === "sistema-san") assert.match(html, /class="project-media"/);
+      if (["sistema-san", "inova"].includes(project)) assert.match(html, /class="project-media"/);
       else assert.doesNotMatch(html, /class="project-media"/);
+      assert.equal((html.match(/class="gallery-item"/g) ?? []).length, ({ "sistema-san": 3, inova: 4 } as Record<string, number>)[project] ?? 0);
+      assert.equal(html.includes('class="section business-section"'), project !== "research");
       if (project === "tsugrowth") assert.doesNotMatch(html, /class="case-links"|app.notion.com/);
       else assert.match(html, /class="case-links"/);
       if (project !== "research") assert.match(html, /class="case-status is-progress"/);
       else assert.doesNotMatch(html, /class="case-status is-progress"/);
-      const sequence = ["tsugrowth", "sistema-san", "soel", "research"];
+      const sequence = ["tsugrowth", "sistema-san", "inova", "soel", "research"];
       const next = sequence[(sequence.indexOf(project) + 1) % sequence.length];
       const nextSection = html.slice(html.indexOf('class="next-project dark"'), html.indexOf("</main>"));
       assert.ok(nextSection.includes(`href="${href(locale, `projects/${next}`)}"`), `${locale}/${project}: next project follows relevance order`);
