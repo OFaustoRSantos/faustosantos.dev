@@ -1587,13 +1587,202 @@
     "top": "Back to top"
   },
   "resume": {
-    "eyebrow": "Resume / At a glance",
+    "eyebrow": "Resume",
     "title": "Fausto Santos",
-    "description": "Builder · Education, AI, business workflows & volunteer operations · Rio de Janeiro, Brazil",
-    "print": "Print this profile",
-    "note": "Use the button to print this page or save it as a PDF.",
-    "skillsTitle": "Tools & languages",
-    "skills": "TypeScript, JavaScript, Vue, React, Node.js, SQL, REST APIs, AI-assisted workflows, product discovery, volunteer operations and process documentation. Portuguese (native), English (advanced), French (learning)."
+    "headline": "Student founder · Education technology, AI and economics",
+    "location": "Rio de Janeiro, Brazil",
+    "summary": "I build software for public schools, lead a volunteer organization that opens science olympiads to more students, and turn business problems into systems people use.",
+    "download": "Download PDF",
+    "file": "/resume/Fausto-Santos-Resume.pdf",
+    "print": "Print",
+    "fullProject": "See the project",
+    "labels": {
+      "education": "Education",
+      "experience": "Experience",
+      "awards": "Honors & awards",
+      "activities": "Leadership & activities",
+      "skills": "Skills & languages"
+    },
+    "education": [
+      {
+        "name": "Pensi Colégio e Curso",
+        "role": "High school · full merit scholarship",
+        "date": "2022 — 2026",
+        "link": "",
+        "bullets": [
+          "Top 3 among 21,000+ students in the school network.",
+          "IME/ITA track: advanced math and science for engineering schools."
+        ]
+      },
+      {
+        "name": "California Baptist University",
+        "role": "Microeconomics · university course",
+        "date": "2026",
+        "link": "",
+        "bullets": [
+          "Grade A, 4 college credits."
+        ]
+      },
+      {
+        "name": "Universidade de São Paulo (USP)",
+        "role": "Chemistry training for international olympiads",
+        "date": "2026",
+        "link": "",
+        "bullets": [
+          "65 hours of university-level chemistry."
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "name": "Sistema San",
+        "role": "Founder & Lead Developer",
+        "date": "Apr 2026 — Present",
+        "link": "projects/sistema-san",
+        "bullets": [
+          "Built a platform that turns assessment results into next week’s lessons, for four roles from teachers to regional managers.",
+          "Took it to a pilot in a public school with 15+ teachers and rebuilt it five times until it fit their routine.",
+          "Designed the AI pipelines that read textbooks and exams and suggest lessons for each skill gap (TypeScript, Vue, Node.js)."
+        ]
+      },
+      {
+        "name": "SOEL",
+        "role": "Founder · Leadership & Technology",
+        "date": "Jan 2025 — Present",
+        "link": "projects/soel",
+        "bullets": [
+          "Lead a science olympiad organization: 35 volunteers in nine teams, 4,000 students reached and 350+ medals in 2025.",
+          "Rebuilt the team from 12 to 35 volunteers with one owner and monthly goals per area and about 50 documented processes.",
+          "Developed the internal management system the teams use every week."
+        ]
+      },
+      {
+        "name": "Tsugrowth",
+        "role": "Business Strategy & Innovation Intern",
+        "date": "Aug 2026 — Present",
+        "link": "projects/tsugrowth",
+        "bullets": [
+          "Turned a manual sponsorship process into a six-stage AI workflow with human approval: 56 brands researched, 12 proposals and R$30M (about US$5M) in total proposal value.",
+          "Five partnerships closed with the new system, compared with one before it.",
+          "Lead development of a retail operations system planned for 14,000 users, now in pilot, with an Android app that works offline."
+        ]
+      },
+      {
+        "name": "INOVA",
+        "role": "Founder · Product & Technology",
+        "date": "Sep 2026 — Present",
+        "link": "projects/inova",
+        "bullets": [
+          "Created a study platform for olympiads and admissions abroad that tells students what to study each day.",
+          "Published 88 lessons across eight courses, an open diagnostic and official data from 23 universities."
+        ]
+      },
+      {
+        "name": "AI in Education Research",
+        "role": "Independent researcher",
+        "date": "Apr 2025 — Aug 2026",
+        "link": "projects/research",
+        "bullets": [
+          "Reviewed 20+ papers and interviewed eight education professionals on why diagnostic data rarely changes teaching.",
+          "Built the prototype that became Sistema San. Best Project in Sociolinguistics at the ABRIC scientific symposium."
+        ]
+      },
+      {
+        "name": "Smart Court",
+        "role": "Co-founder · Product & Technology",
+        "date": "Nov 2026 — Present",
+        "link": "",
+        "bullets": [
+          "Co-founded a sports startup that brings computer vision to pickleball arenas; developing and testing the first version."
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "date": "2026",
+        "name": "International Mendeleev Chemistry Olympiad",
+        "detail": "Selected for Team Brazil, top 9 nationally"
+      },
+      {
+        "date": "2026",
+        "name": "Brazilian Economics Olympiad (OBECON)",
+        "detail": "Silver medal, top 20 in Brazil"
+      },
+      {
+        "date": "2025",
+        "name": "Brazilian Chemistry Olympiad",
+        "detail": "National silver medal"
+      },
+      {
+        "date": "2026",
+        "name": "Brazilian AI Olympiad (ONIA)",
+        "detail": "National stage, top 5%"
+      },
+      {
+        "date": "2025",
+        "name": "Brazilian Investment Olympiad",
+        "detail": "National silver medal"
+      },
+      {
+        "date": "2024",
+        "name": "Brazilian Physics Olympiad",
+        "detail": "National bronze medal"
+      },
+      {
+        "date": "2025",
+        "name": "Math Kangaroo (Canguru)",
+        "detail": "Gold medal"
+      },
+      {
+        "date": "2021—25",
+        "name": "Brazilian Astronomy Olympiad (OBA)",
+        "detail": "4× gold medal"
+      }
+    ],
+    "activities": [
+      {
+        "name": "Prep Program, Fundação Estudar",
+        "role": "Scholar, columnist & ambassador",
+        "date": "Dec 2025 — Present",
+        "link": "",
+        "bullets": [
+          "Selected for Brazil’s leading college-access program (about 0.7% of applicants) and presented my research at its main event.",
+          "Raised R$24,000 with a partner, wrote for Estudar Fora and made videos with 45,000+ views in one week."
+        ]
+      },
+      {
+        "name": "Pensi volleyball team",
+        "role": "Captain, elected by peers",
+        "date": "High school",
+        "link": "",
+        "bullets": [
+          "Led weekly workouts for 35+ students and helped organize a 15-school tournament."
+        ]
+      },
+      {
+        "name": "Summit · LaunchX · TKS",
+        "role": "Selective programs",
+        "date": "2025 — 2026",
+        "link": "",
+        "bullets": [
+          "Summit STEM Fellow; scholarship offers from LaunchX and The Knowledge Society."
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "label": "Technology",
+        "text": "TypeScript, Python, SQL, C++, Vue, React, Next.js, Node.js, PostgreSQL, applied AI"
+      },
+      {
+        "label": "Business",
+        "text": "Financial valuation, unit economics (CAC, LTV), business cases, product discovery, process design"
+      },
+      {
+        "label": "Languages",
+        "text": "Portuguese (native), English (advanced), French (learning)"
+      }
+    ]
   },
   "notFound": {
     "title": "This page hasn’t been built.",

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import test from "node:test";
-import { href, siteUrl, staticRoutes } from "../src/lib/content";
+import { getContent, href, siteUrl, staticRoutes } from "../src/lib/content";
 
 const exported = existsSync(join(process.cwd(), "out", "index.html"));
 const htmlFor = (path: string) => readFileSync(join(process.cwd(), "out", path, "index.html"), "utf8");
@@ -36,8 +36,8 @@ test("production export contains every localized page, metadata and working inte
         const target = match[1];
         if (!target.startsWith("/") && !target.startsWith("#")) continue;
         const [targetPath, fragment] = target.split("#");
-        if (targetPath.startsWith("/images/")) {
-          assert.ok(existsSync(join(process.cwd(), "out", targetPath)), `${url}: missing image ${targetPath}`);
+        if (targetPath.startsWith("/images/") || targetPath.endsWith(".pdf")) {
+          assert.ok(existsSync(join(process.cwd(), "out", targetPath)), `${url}: missing file ${targetPath}`);
           assert.equal(fragment, undefined);
           continue;
         }
@@ -203,5 +203,17 @@ test("export publishes real photos and no repository navigation or unavailable S
     assert.ok(san.includes('href="https://www.sistemasan.com.br/a16z-academy"'));
     assert.ok(san.includes('src="/images/sistema-san-diretor.webp"'));
     assert.ok(htmlFor(href(locale, "projects/soel")).includes("Cometa Olímpico"));
+  }
+});
+
+test("the resume page is a full CV with a downloadable PDF and no phone number", { skip: !exported }, () => {
+  for (const locale of ["en", "pt"] as const) {
+    const { resume } = getContent(locale);
+    const html = htmlFor(href(locale, "resume"));
+    for (const id of ["education", "experience", "awards", "activities", "skills"]) assert.match(html, new RegExp(`id="cv-${id}"`));
+    assert.ok(html.includes(`href="${resume.file}"`));
+    const pdf = readFileSync(join(process.cwd(), "out", resume.file));
+    assert.equal(pdf.subarray(0, 5).toString(), "%PDF-");
+    assert.doesNotMatch(html, /96478|\+55/);
   }
 });

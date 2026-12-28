@@ -1587,13 +1587,202 @@
     "top": "Voltar ao topo"
   },
   "resume": {
-    "eyebrow": "Currículo / Visão geral",
+    "eyebrow": "Currículo",
     "title": "Fausto Santos",
-    "description": "Builder · Educação, IA, fluxos de negócio e gestão voluntária · Rio de Janeiro, Brasil",
-    "print": "Imprimir este perfil",
-    "note": "Use o botão para imprimir esta página ou salvá-la em PDF.",
-    "skillsTitle": "Ferramentas e idiomas",
-    "skills": "TypeScript, JavaScript, Vue, React, Node.js, SQL, APIs REST, fluxos assistidos por IA, descoberta de produto, gestão de voluntários e documentação de processos. Português (nativo), inglês (avançado), francês (em aprendizado)."
+    "headline": "Estudante e fundador · Tecnologia para educação, IA e economia",
+    "location": "Rio de Janeiro, Brasil",
+    "summary": "Crio software para escolas públicas, lidero uma organização voluntária que leva olimpíadas científicas a mais estudantes e transformo problemas de negócio em sistemas que as pessoas usam.",
+    "download": "Baixar PDF",
+    "file": "/resume/Fausto-Santos-Curriculo.pdf",
+    "print": "Imprimir",
+    "fullProject": "Ver o projeto",
+    "labels": {
+      "education": "Formação",
+      "experience": "Experiência",
+      "awards": "Prêmios e olimpíadas",
+      "activities": "Liderança e atividades",
+      "skills": "Competências e idiomas"
+    },
+    "education": [
+      {
+        "name": "Pensi Colégio e Curso",
+        "role": "Ensino médio · bolsa integral por mérito",
+        "date": "2022 — 2026",
+        "link": "",
+        "bullets": [
+          "Top 3 entre mais de 21 mil estudantes da rede.",
+          "Turma IME/ITA: matemática e ciências avançadas."
+        ]
+      },
+      {
+        "name": "California Baptist University",
+        "role": "Microeconomia · curso universitário",
+        "date": "2026",
+        "link": "",
+        "bullets": [
+          "Nota A, 4 créditos universitários."
+        ]
+      },
+      {
+        "name": "Universidade de São Paulo (USP)",
+        "role": "Treinamento em química para olimpíadas internacionais",
+        "date": "2026",
+        "link": "",
+        "bullets": [
+          "65 horas de química em nível universitário."
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "name": "Sistema San",
+        "role": "Fundador e desenvolvedor principal",
+        "date": "abr. 2026 — hoje",
+        "link": "projects/sistema-san",
+        "bullets": [
+          "Criei uma plataforma que transforma resultados de avaliações nas aulas da semana seguinte, para quatro perfis, do professor ao gestor regional.",
+          "Levei o sistema a um piloto em escola pública com mais de 15 professores e o refiz cinco vezes até caber na rotina deles.",
+          "Desenhei os fluxos de IA que leem livros e provas e sugerem aulas para cada lacuna (TypeScript, Vue, Node.js)."
+        ]
+      },
+      {
+        "name": "SOEL",
+        "role": "Fundador · Liderança e tecnologia",
+        "date": "jan. 2025 — hoje",
+        "link": "projects/soel",
+        "bullets": [
+          "Lidero 35 voluntários em nove times que preparam para olimpíadas: 4 mil estudantes alcançados e mais de 350 medalhas em 2025.",
+          "Reconstruí a equipe de 12 para 35 voluntários, com um responsável e metas mensais por área e cerca de 50 processos documentados.",
+          "Desenvolvi o sistema interno de gestão que os times usam toda semana."
+        ]
+      },
+      {
+        "name": "Tsugrowth",
+        "role": "Estagiário de Estratégia de Negócios e Inovação",
+        "date": "ago. 2026 — hoje",
+        "link": "projects/tsugrowth",
+        "bullets": [
+          "Transformei um processo manual de patrocínio em um fluxo de IA com seis etapas e aprovação humana: 56 marcas pesquisadas, 12 propostas e R$ 30 milhões em valor total de propostas.",
+          "Cinco parcerias fechadas com o novo sistema, contra uma antes dele.",
+          "Lidero o desenvolvimento de um sistema de varejo para 14 mil usuários planejados, em piloto, com app Android que funciona sem internet."
+        ]
+      },
+      {
+        "name": "INOVA",
+        "role": "Fundador · Produto e tecnologia",
+        "date": "set. 2026 — hoje",
+        "link": "projects/inova",
+        "bullets": [
+          "Criei uma plataforma de estudos para olimpíadas e candidaturas no exterior que mostra o que estudar a cada dia.",
+          "Publiquei 88 aulas em oito cursos, um diagnóstico aberto e dados oficiais de 23 universidades."
+        ]
+      },
+      {
+        "name": "Pesquisa em IA na Educação",
+        "role": "Pesquisador independente",
+        "date": "abr. 2025 — ago. 2026",
+        "link": "projects/research",
+        "bullets": [
+          "Revisei mais de 20 artigos e entrevistei oito profissionais sobre por que dados de diagnóstico raramente mudam o ensino.",
+          "Construí o protótipo que deu origem ao Sistema San. Melhor Projeto em Sociolinguística no simpósio científico da ABRIC."
+        ]
+      },
+      {
+        "name": "Smart Court",
+        "role": "Cofundador · Produto e tecnologia",
+        "date": "nov. 2026 — hoje",
+        "link": "",
+        "bullets": [
+          "Cofundei uma startup esportiva que leva visão computacional a arenas de pickleball; primeira versão em desenvolvimento e testes."
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "date": "2026",
+        "name": "Olimpíada Internacional Mendeleev de Química",
+        "detail": "Selecionado para a equipe do Brasil, top 9 nacional"
+      },
+      {
+        "date": "2026",
+        "name": "Olimpíada Brasileira de Economia (OBECON)",
+        "detail": "Medalha de prata, top 20 do Brasil"
+      },
+      {
+        "date": "2025",
+        "name": "Olimpíada Brasileira de Química",
+        "detail": "Medalha de prata nacional"
+      },
+      {
+        "date": "2026",
+        "name": "Olimpíada Nacional de IA (ONIA)",
+        "detail": "Fase nacional, top 5%"
+      },
+      {
+        "date": "2025",
+        "name": "Olimpíada Brasileira de Investimentos",
+        "detail": "Medalha de prata nacional"
+      },
+      {
+        "date": "2024",
+        "name": "Olimpíada Brasileira de Física",
+        "detail": "Medalha de bronze nacional"
+      },
+      {
+        "date": "2025",
+        "name": "Canguru de Matemática",
+        "detail": "Medalha de ouro"
+      },
+      {
+        "date": "2021—25",
+        "name": "Olimpíada Brasileira de Astronomia (OBA)",
+        "detail": "4 medalhas de ouro"
+      }
+    ],
+    "activities": [
+      {
+        "name": "Programa Prep, Fundação Estudar",
+        "role": "Bolsista, colunista e embaixador",
+        "date": "dez. 2025 — hoje",
+        "link": "",
+        "bullets": [
+          "Selecionado entre cerca de 0,7% dos inscritos; apresentei minha pesquisa no evento principal do programa.",
+          "Arrecadei R$ 24 mil em dupla, escrevi para o Estudar Fora e fiz vídeos com mais de 45 mil visualizações em uma semana."
+        ]
+      },
+      {
+        "name": "Time de vôlei do Pensi",
+        "role": "Capitão, eleito pelos colegas",
+        "date": "Ensino médio",
+        "link": "",
+        "bullets": [
+          "Conduzi treinos semanais para mais de 35 estudantes e ajudei a organizar um torneio com 15 escolas."
+        ]
+      },
+      {
+        "name": "Summit · LaunchX · TKS",
+        "role": "Programas seletivos",
+        "date": "2025 — 2026",
+        "link": "",
+        "bullets": [
+          "Summit STEM Fellow; ofertas de bolsa da LaunchX e da The Knowledge Society."
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "label": "Tecnologia",
+        "text": "TypeScript, Python, SQL, C++, Vue, React, Next.js, Node.js, PostgreSQL, IA aplicada"
+      },
+      {
+        "label": "Negócios",
+        "text": "Valuation, métricas por cliente (CAC e LTV), business cases, descoberta de produto, desenho de processos"
+      },
+      {
+        "label": "Idiomas",
+        "text": "Português (nativo), inglês (avançado), francês (em aprendizado)"
+      }
+    ]
   },
   "notFound": {
     "title": "Esta página ainda não foi construída.",
