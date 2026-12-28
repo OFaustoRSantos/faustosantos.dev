@@ -147,15 +147,15 @@
   "stats": [
     {
       "value": "US$5 mi",
-      "label": "estimativa de pipeline de propostas (~R$30M), não receita"
+      "label": "valor total das propostas de patrocínio (R$30M)"
     },
     {
       "value": "14 mil",
-      "label": "colaboradores no escopo previsto do EVER; produto em desenvolvimento"
+      "label": "usuários planejados em um sistema de trade marketing; piloto iniciado"
     },
     {
       "value": "4 mil",
-      "label": "estudantes ensinados pela SOEL; diferente de alcance em redes"
+      "label": "estudantes ensinados pela SOEL"
     },
     {
       "value": "Top 20",
@@ -174,8 +174,8 @@
         "slug": "tsugrowth",
         "bullets": [
           "Frente de cruzeiros: Transformei um processo manual de patrocínio em um fluxo de IA com seis etapas, quatro ferramentas interativas, nove skills reutilizáveis e uma via rápida de propostas, com aprovação humana antes do envio.",
-          "Pesquisei 56 marcas, estruturei 261 ideias de ativação e produzi 12 decks; o trabalho apoiou três parcerias fechadas. A CEO responde por preço e negociação; o gerente nacional valida as propostas.",
-          "Frente de varejo: Lidero o produto EVER: traduzo pesquisa de campo em um fluxo Android offline-first, portal web e regras operacionais para execução de varejo. Escopo previsto: 14 mil colaboradores; implantação e adoção não são resultados concluídos."
+          "Pesquisei 56 marcas, estruturei 261 ideias de ativação e produzi 12 decks, com R$30M em valor total de propostas. Resultado: 5 parcerias fechadas, contra 1 antes do sistema.",
+          "Frente de produto: Desenvolvo o EVER, sistema de trade marketing com vários papéis para 14 mil usuários planejados, com aplicativo e portal web em piloto. Também construí o novo site da TSU com painel de gestão e uma fábrica de propostas para eventos."
         ],
         "related": {
           "name": "",
@@ -191,8 +191,8 @@
         "slug": "sistema-san",
         "bullets": [
           "Transformei um problema escolar em produto: professores tinham dados diagnósticos, mas faltava um caminho prático das lacunas de aprendizagem para as aulas da semana.",
-          "Construí a plataforma TypeScript/Vue/Node que conecta avaliações, currículo, planejamento, papéis escolares e acompanhamento, desenvolvendo com feedback de profissionais da educação.",
-          "Levei o produto a um piloto na rede pública com 15+ professores. A apresentação pública usa dados demonstrativos; não comprova ganho de aprendizagem ou tempo economizado."
+          "Construí a plataforma TypeScript/Vue/Node que conecta avaliações, currículo, planejamento e acompanhamento para quatro papéis: professores, coordenadores, diretores e gestores da CRE.",
+          "Levei o produto a um piloto na rede pública com 15+ professores e sigo melhorando com o retorno de quem trabalha na escola."
         ],
         "related": {
           "name": "Pesquisa em IA na Educação",
@@ -201,8 +201,25 @@
           "bullets": [
             "Revisei 20+ artigos e entrevistei oito profissionais da educação para investigar por que dados diagnósticos raramente viram ensino personalizado.",
             "Concebi um método de personalização apoiada por IA e construí um protótipo para professores; a pesquisa definiu o problema e os requisitos do San System.",
-            "Apresentei o trabalho na ABRIC, recebendo Melhor Projeto em Sociolinguística; submeti-o à FEBRACE e ao Prêmio Jovem Cientista. Submissão não é premiação."
+            "Apresentei o trabalho na ABRIC, recebendo Melhor Projeto em Sociolinguística; submeti-o à FEBRACE e ao Prêmio Jovem Cientista."
           ]
+        }
+      },
+      {
+        "name": "INOVA",
+        "role": "Fundador · produto e tecnologia",
+        "date": "Set 2026 — hoje",
+        "slug": "inova",
+        "bullets": [
+          "Fundei uma plataforma de estudo para quem se prepara para olimpíadas científicas e para estudar fora, a partir do que aprendi na SOEL.",
+          "Construí aulas, trilhas, banco de questões, simulados e um plano diário que responde a uma pergunta: o que estudar agora?",
+          "Publiquei o site com 88 aulas escritas em 8 cursos, um diagnóstico aberto e dados oficiais de 23 universidades."
+        ],
+        "related": {
+          "name": "",
+          "date": "",
+          "bullets": [],
+          "link": ""
         }
       },
       {
@@ -213,7 +230,24 @@
         "bullets": [
           "Liderei 35 voluntários em nove times, passando da delegação de tarefas para resultados, responsabilidades semanais, onboarding e revisão cruzada.",
           "Criei cerca de 50 processos documentados, modelos de planilha de tarefas e documentação padronizada; organizei campanhas, materiais de ensino e quatro parcerias.",
-          "Ajudei a ensinar 4 mil estudantes e criar o Cometa Olímpico. Construí o ERP Node.js/TypeScript usado internamente, com adoção variável por cargo, e fundei a INOVA, plataforma de estudo que tem a SOEL como comunidade parceira."
+          "Ajudei a ensinar 4 mil estudantes e criar o Cometa Olímpico. Construí o ERP Node.js/TypeScript usado internamente e fundei a INOVA, plataforma de estudo que tem a SOEL como comunidade parceira."
+        ],
+        "related": {
+          "name": "",
+          "date": "",
+          "bullets": [],
+          "link": ""
+        }
+      },
+      {
+        "name": "Smart Court",
+        "role": "Cofundador · produto e tecnologia",
+        "date": "Nov 2026 — hoje",
+        "slug": "",
+        "bullets": [
+          "Cofundei uma startup de esportes que leva visão computacional às arenas de pickleball.",
+          "Transformei pesquisa de mercado em plano de produto: fluxos priorizados, arquitetura técnica e cerca de 40 telas desenhadas.",
+          "Agora desenvolvo e testo a primeira versão com o time."
         ],
         "related": {
           "name": "",
@@ -229,7 +263,7 @@
         "slug": "",
         "bullets": [
           "Escrevi para o Estudar Fora, incluindo a cobertura do principal evento da fundação, e apresentei minha pesquisa em educação no evento.",
-          "Arrecadei R$24 mil com uma dupla (aproximadamente US$5 mil à época); é um resultado compartilhado de fundraising, não uma conquista individual.",
+          "Arrecadei R$24 mil (cerca de US$5 mil à época) em uma campanha de captação feita em dupla.",
           "Produzi vídeos do Prep Creators com 45 mil+ visualizações em uma semana e indiquei 20+ candidatos como embaixador."
         ],
         "related": {
@@ -242,7 +276,76 @@
     ],
     "previous": "Experiência anterior",
     "next": "Próxima experiência",
-    "browse": "Explore a experiência — deslize ou use as setas"
+    "browse": "Explore a experiência — deslize ou use as setas",
+    "more": "Mais informações",
+    "close": "Fechar",
+    "details": {
+      "slug": "tsugrowth",
+      "title": "Tudo o que construí no estágio",
+      "intro": "Seis frentes, cada uma da situação que encontrei ao resultado.",
+      "labels": [
+        "Situação",
+        "Tarefa",
+        "Ação",
+        "Resultado"
+      ],
+      "items": [
+        {
+          "title": "Fluxo de patrocínio com IA para cruzeiros",
+          "steps": [
+            "Cada deck de patrocínio era pesquisado e montado à mão, e só uma parceria tinha sido fechada.",
+            "Criar um caminho repetível da marca candidata à proposta aprovada.",
+            "Desenhei um fluxo de seis etapas com quatro ferramentas de IA, nove skills reutilizáveis e uma via expressa para propostas urgentes. Ele confere restrições do navio e exclusividade de categoria, e uma pessoa aprova cada proposta.",
+            "56 marcas pesquisadas, 261 ideias, 12 decks e R$30M em propostas. 5 parcerias fechadas, contra 1 antes."
+          ]
+        },
+        {
+          "title": "EVER, o sistema de trade marketing",
+          "steps": [
+            "Rotinas, fotos e problemas das lojas precisavam chegar a supervisores e equipes centrais com responsável e prazo.",
+            "Transformar o trabalho de campo em um produto para 14 mil usuários planejados, com papéis diferentes.",
+            "Estudei o domínio e escrevi 102 regras de negócio e 7 máquinas de estado a partir de 56 artigos de pesquisa. Liderei o desenvolvimento de um app Android que funciona offline e de um portal web com acesso por papel.",
+            "Aplicativo e portal web em piloto."
+          ]
+        },
+        {
+          "title": "Fábrica de propostas para eventos",
+          "steps": [
+            "O conhecimento sobre marcas, espaços e negociações ficava espalhado em arquivos e conversas.",
+            "Levar cada espaço do evento da oportunidade aberta à parceria fechada, em um só lugar.",
+            "Construí uma plataforma que mapeia espaços, dá nota de 0 a 100 a cada marca em seis dimensões, faz as perguntas difíceis sobre a ideia e gera proposta, slides e PDF. Uma pessoa aprova com checklist, e a marca acompanha em um portal próprio.",
+            "Um só fluxo para marcas, propostas, apresentações, contratos e entregas, pronto para mais de um evento."
+          ]
+        },
+        {
+          "title": "Novo site da TSU e painel de gestão",
+          "steps": [
+            "A empresa precisava de um site que mostrasse seu trabalho e que a equipe atualizasse sem depender de um desenvolvedor.",
+            "Entregar o site público e a ferramenta por trás dele.",
+            "Construí as páginas e uma área administrativa em que a produção cuida de blog, cases e conteúdo do LinkedIn.",
+            "Páginas e painel construídos; a publicação no domínio da empresa é o próximo passo."
+          ]
+        },
+        {
+          "title": "Treinamento de IA para a equipe",
+          "steps": [
+            "Os bons usos de IA ficavam em conversas pessoais, e cada pessoa começava do zero.",
+            "Dar a todos as mesmas ferramentas e a mesma forma de trabalhar.",
+            "Organizei o espaço compartilhado do Claude, criei seis skills para tarefas do dia a dia e apresentei treinamentos.",
+            "Uma biblioteca de skills de IA que toda a equipe pode reutilizar."
+          ]
+        },
+        {
+          "title": "Automação de mensagens para cruzeiros",
+          "steps": [
+            "O time de cruzeiros pediu uma forma de automatizar mensagens com influenciadores e agentes sociais.",
+            "Desenhar uma ferramenta interna com propósito parecido com o do ManyChat.",
+            "Transformei o pedido em fluxos de mensagem e comecei a construir a ferramenta, separada do fluxo de patrocínio.",
+            "Em desenvolvimento com o time de cruzeiros."
+          ]
+        }
+      ]
+    }
   },
   "work": {
     "eyebrow": "Projetos selecionados",
@@ -269,7 +372,7 @@
     "supportingResearch": "Pesquisa por trás do San System",
     "problem": "01 — O problema",
     "contribution": "02 — Minha contribuição",
-    "numbers": "03 — Números em contexto",
+    "numbers": "03 — Números",
     "stack": "04 — Tecnologia",
     "stackTitle": "Como o sistema se sustenta.",
     "evolution": "06 — Evolução do projeto",
@@ -280,7 +383,7 @@
       "Situação",
       "Tarefa",
       "Ação",
-      "Resultado / próximo passo"
+      "Resultado"
     ],
     "researchStage": "Pesquisa → produto",
     "researchLink": "Conheça a pesquisa de origem",
@@ -293,7 +396,14 @@
       "Por que importa",
       "Modelo",
       "Estágio"
-    ]
+    ],
+    "flows": "Como funciona",
+    "flowsTitle": "O caminho, passo a passo.",
+    "flowActors": {
+      "person": "Pessoa",
+      "ai": "IA",
+      "system": "Sistema"
+    }
   },
   "projects": [
     {
@@ -324,8 +434,8 @@
           "label": "professores usando o piloto"
         },
         {
-          "value": "3",
-          "label": "papéis: diretores, coordenadores e professores"
+          "value": "4",
+          "label": "papéis: professores, coordenadores, diretores e gestores da CRE"
         },
         {
           "value": "1",
@@ -339,7 +449,7 @@
       ],
       "problemTitle": "Planejar para a turma.\nEnxergar cada estudante.",
       "problem": "O planejamento pedagógico precisa conectar informações da rede, necessidades de cada turma e acompanhamento individual. O Sistema San usa IA para automatizar essa preparação e reunir planos, simulados e relatórios em um sistema de gestão.",
-      "caveat": "É um piloto, não uma evidência de ganho de aprendizagem ou de tempo economizado. O número de professores é o informado no overview fornecido.",
+      "caveat": "O piloto acontece em uma rede municipal com 15+ professores. Quatro papéis usam o mesmo sistema, cada um com sua visão.",
       "contributionTitle": "O fluxo que construí, dos dados à sala de aula.",
       "contributions": [
         {
@@ -356,17 +466,17 @@
         },
         {
           "title": "Transformar livros em contexto estruturado",
-          "text": "Construí upload privado de PDFs, extração de texto, processamento por trechos, estados/checkpoints e validação de JSON pedagógico de unidades, questões e habilidades. Isso prepara contexto reutilizável para planejar; não afirma que todo PDF escaneado ou toda geração de IA funciona."
+          "text": "Construí upload privado de PDFs, extração de texto, processamento por trechos, estados/checkpoints e validação de JSON pedagógico de unidades, questões e habilidades. O resultado é contexto didático que pode ser reutilizado em cada plano."
         },
         {
-          "title": "Fechar o ciclo de ensino com cuidado",
-          "text": "Construí superfícies de planejamento, aprovação e acompanhamento e desenhei o próximo ciclo: diagnosticar, alinhar currículo, apoiar ensino e revisitar resultados. Mantenho revisão do educador e separo fluxos implementados das integrações e medições de aprendizagem ainda por vir."
+          "title": "Fechar o ciclo de ensino",
+          "text": "Construí telas de planejamento, aprovação e acompanhamento e desenhei o próximo ciclo de personalização: diagnosticar, alinhar currículo, apoiar o ensino e revisitar resultados. O educador revisa cada etapa."
         }
       ],
       "media": {
         "src": "/images/sistema-san-diretor.webp",
-        "alt": "Painel do diretor do Sistema San com cobertura de avaliações, resultados por disciplina e execução de aulas usando dados demonstrativos",
-        "caption": "Interface real do San com dados demonstrativos, da apresentação pública para a a16z Academy. Estes números não são resultados medidos do piloto."
+        "alt": "Novo painel do diretor no Sistema San com cobertura de avaliações, resultados por disciplina e andamento das aulas, dados demonstrativos",
+        "caption": "Nova interface do Sistema San, com dados demonstrativos."
       },
       "stack": [
         {
@@ -401,19 +511,19 @@
         {
           "date": "2027 · objetivo",
           "title": "Chegar a mais escolas",
-          "text": "Ampliar o piloto. Próximo passo, não resultado já alcançado."
+          "text": "Ampliar o piloto para mais escolas e medir o impacto na aprendizagem."
         }
       ],
       "star": [
         "Escolas tinham dados diagnósticos sem um fluxo prático de ensino.",
         "Ajudar professores a transformar lacunas nas aulas da semana.",
         "Pesquisei o problema, entrevistei educadores e construí o San System.",
-        "Piloto na rede pública; expansão e medição de impacto são próximos passos."
+        "Em piloto com 15+ professores da rede pública; quatro papéis em um só sistema."
       ],
       "executive": [
         "Professores já tinham resultados de avaliação e indicadores da rede, mas transformar esses dados no que ensinar em seguida era um trabalho fragmentado. Minha pesquisa começou em abril de 2025 com revisão e entrevistas; o San System transforma esse método em um fluxo escolar prático.",
-        "O professor consulta necessidades da turma e dos estudantes, seleciona tempos da grade, define objetivos e prepara um plano semanal para revisão. Coordenação e direção têm visões próprias para acompanhar, aprovar e organizar. O sistema combina processamento determinístico de avaliações com contexto curricular e materiais estruturados.",
-        "Construí a plataforma TypeScript/Vue/Node e a pipeline que organiza PDFs didáticos municipais em JSON pedagógico validado. A apresentação pública mostra telas reais com dados demonstrativos. O piloto com 15+ professores é escopo informado, não ganho de aprendizagem medido; o ciclo completo de personalização segue em desenvolvimento e validação."
+        "O professor consulta necessidades da turma e dos estudantes, seleciona tempos da grade, define objetivos e prepara um plano semanal para revisão. Coordenação e direção têm visões próprias para acompanhar, aprovar e organizar, e o gestor da CRE enxerga a rede inteira. O sistema combina processamento determinístico de avaliações com contexto curricular e materiais estruturados.",
+        "Construí a plataforma TypeScript/Vue/Node e a pipeline que organiza PDFs didáticos municipais em JSON pedagógico validado. O produto está em piloto com 15+ professores, e o retorno deles define o que construo em seguida."
       ],
       "workstreams": [],
       "gallery": [
@@ -431,13 +541,84 @@
           "src": "/images/sistema-san-grade.webp",
           "alt": "Editor de grade horária semanal no San com matérias por dia e tempo, dados demonstrativos",
           "caption": "Editor de grade: a matriz publicada vira uma semana de aulas, com pausas e professores."
+        },
+        {
+          "src": "/images/sistema-san-gestor.webp",
+          "alt": "Painel do gestor da CRE no San com escolas, períodos letivos e ferramentas da rede, dados demonstrativos",
+          "caption": "Visão do gestor da CRE: escolas, períodos letivos ativos e os instrumentos para conduzir a rede."
         }
       ],
       "business": [
-        "Redes públicas de ensino. Na escola, quem usa são professores, coordenadores e diretores; a rede acompanha o conjunto.",
+        "Redes públicas de ensino. Professores, coordenadores e diretores usam na escola; o gestor da CRE acompanha a rede inteira.",
         "Os dados de avaliação já existem e dão trabalho para coletar. O San os torna úteis no planejamento que o professor já precisa fazer.",
-        "Software para a instituição, não vendido ao professor individualmente. Não há preço nem contrato comercial anunciado.",
-        "Piloto em uma rede municipal. Próximo passo: medir uso e impacto antes de expandir."
+        "Software para a instituição: a rede adota e cada papel recebe seu acesso.",
+        "Piloto em uma rede municipal. Próximo passo: medir o impacto e chegar a mais escolas."
+      ],
+      "flows": [
+        {
+          "kind": "Negócio",
+          "title": "Da avaliação à aula da próxima semana",
+          "loop": "Novos resultados reiniciam o ciclo",
+          "steps": [
+            {
+              "actor": "system",
+              "title": "Avaliação",
+              "text": "Resultados da rede chegam por turma e habilidade"
+            },
+            {
+              "actor": "person",
+              "title": "Professor",
+              "text": "Vê quais habilidades precisam de atenção"
+            },
+            {
+              "actor": "ai",
+              "title": "Plano semanal",
+              "text": "Prepara o plano com currículo e livros"
+            },
+            {
+              "actor": "person",
+              "title": "Coordenador",
+              "text": "Revisa e aprova"
+            },
+            {
+              "actor": "person",
+              "title": "Diretor e gestor da CRE",
+              "text": "Acompanham a escola e a rede"
+            }
+          ]
+        },
+        {
+          "kind": "Tecnologia",
+          "title": "Do PDF didático ao plano reutilizável",
+          "loop": "Se a validação falha, o trecho é processado de novo",
+          "steps": [
+            {
+              "actor": "person",
+              "title": "Envio do PDF",
+              "text": "Arquivo privado com material didático"
+            },
+            {
+              "actor": "system",
+              "title": "Fila",
+              "text": "Texto extraído por trechos, com checkpoints"
+            },
+            {
+              "actor": "ai",
+              "title": "Estrutura",
+              "text": "Unidades, questões e habilidades viram JSON"
+            },
+            {
+              "actor": "system",
+              "title": "Validação",
+              "text": "Só dados válidos são salvos"
+            },
+            {
+              "actor": "person",
+              "title": "Planejamento",
+              "text": "O professor reutiliza em cada plano"
+            }
+          ]
+        }
       ]
     },
     {
@@ -473,7 +654,7 @@
         },
         {
           "value": "4 mil",
-          "label": "estudantes ensinados, não alcance em redes"
+          "label": "estudantes ensinados"
         },
         {
           "value": "4",
@@ -487,7 +668,7 @@
       ],
       "problemTitle": "Acesso não se sustenta\nsó com uma boa aula.",
       "problem": "A SOEL apoia estudantes da escola pública no caminho até as olimpíadas. Sustentar uma organização voluntária de ensino também exige lideranças, responsabilidades claras, documentação e rotinas.",
-      "caveat": "4 mil estudantes ensinados não são o mesmo que os 241 membros das comunidades ou alcance online. O ERP interno existe e tem adoção desigual; a INOVA é uma plataforma separada, ainda em desenvolvimento.",
+      "caveat": "4 mil estudantes ensinados, quatro comunidades com 241 membros e um ERP interno que apoia os times voluntários.",
       "contributionTitle": "O trabalho por trás da comunidade.",
       "contributions": [
         {
@@ -508,7 +689,7 @@
         },
         {
           "title": "Site, ERP interno e o caminho até a INOVA",
-          "text": "Construí o site e um ERP em Node.js/TypeScript para a organização interna. A adoção varia por cargo: alguns usam com frequência, outros pontualmente. Essas lições orientam a INOVA, plataforma de estudo que fundei e que tem a SOEL como comunidade parceira."
+          "text": "Construí o site e um ERP em Node.js/TypeScript para a organização interna. O que aprendi ao operá-lo orienta a INOVA, plataforma de estudo que fundei e que tem a SOEL como comunidade parceira."
         }
       ],
       "media": {
@@ -544,7 +725,7 @@
         {
           "date": "2025",
           "title": "Construir a estrutura",
-          "text": "Construção de rotinas, materiais de ensino, site e ERP interno; aprendizado de que adoção exige liderança, não só software."
+          "text": "Construção de rotinas, materiais de ensino, site e ERP interno; união do software com formação de líderes."
         },
         {
           "date": "Hoje",
@@ -559,8 +740,8 @@
         "4 mil ensinados e quatro parcerias; agora comunidade parceira da INOVA."
       ],
       "executive": [
-        "A SOEL conecta estudantes a olimpíadas, pesquisa, estágios e summer programs. Quatro comunidades reúnem 241 estudantes, com clubes e quatro programas de mentoria. O trabalho mais amplo de ensino soma 4 mil estudantes ensinados — medida diferente de membros das comunidades ou alcance em redes.",
-        "Meu trabalho inclui recrutar e integrar voluntários, formar líderes, desenhar campanhas, padronizar documentação e construir o site e o ERP em Node.js/TypeScript. Alguns cargos usam o ERP com frequência; outros, pontualmente. Em paralelo, fundei a INOVA, plataforma de estudo separada que tem a SOEL como comunidade parceira.",
+        "A SOEL conecta estudantes a olimpíadas, pesquisa, estágios e summer programs. Quatro comunidades reúnem 241 estudantes, com clubes e quatro programas de mentoria. O trabalho mais amplo de ensino soma 4 mil estudantes ensinados.",
+        "Meu trabalho inclui recrutar e integrar voluntários, formar líderes, desenhar campanhas, padronizar documentação e construir o site e o ERP em Node.js/TypeScript. Em paralelo, fundei a INOVA, plataforma de estudo separada que tem a SOEL como comunidade parceira.",
         "Uma lição central: software sozinho não resolve engajamento voluntário. Passei a trabalhar com resultados claros, responsabilidades semanais e desenvolvimento de lideranças, incluindo treinamento em IA para reduzir trabalho repetitivo."
       ],
       "workstreams": [],
@@ -570,19 +751,58 @@
         "Muitos estudantes não sabem que o caminho existe. A SOEL oferece orientação, comunidade e gente que já passou por ele.",
         "Operação de voluntários, com quatro parcerias formais. O recurso escasso é o tempo das pessoas, por isso processo importa.",
         "Ativa desde janeiro de 2025, com 35 voluntários em nove times."
+      ],
+      "flows": [
+        {
+          "kind": "Negócio",
+          "title": "Como o voluntariado vira resultado para o estudante",
+          "loop": "O retorno melhora a próxima campanha",
+          "steps": [
+            {
+              "actor": "person",
+              "title": "Recrutamento",
+              "text": "Voluntários entram em um dos nove times"
+            },
+            {
+              "actor": "person",
+              "title": "Onboarding",
+              "text": "Jornada estruturada e papel definido"
+            },
+            {
+              "actor": "person",
+              "title": "Resultados semanais",
+              "text": "Metas combinadas com os líderes"
+            },
+            {
+              "actor": "system",
+              "title": "Processo comum",
+              "text": "ERP, modelos e 50 processos documentados"
+            },
+            {
+              "actor": "person",
+              "title": "Revisão cruzada",
+              "text": "Outro time confere o material"
+            },
+            {
+              "actor": "person",
+              "title": "Estudantes",
+              "text": "Aulas, comunidades e mentorias"
+            }
+          ]
+        }
       ]
     },
     {
       "slug": "tsugrowth",
       "name": "Tsugrowth",
-      "badge": "Fluxo comercial em uso · produtos em desenvolvimento",
+      "badge": "Fluxo em uso · EVER em piloto",
       "role": "Estagiário de Estratégia e Inovação",
       "period": "Ago 2026 — hoje",
-      "status": "Em desenvolvimento · fluxo de patrocínio em uso; EVER em desenvolvimento; ferramenta de mensagens em construção",
-      "built": "Meu trabalho na Tsugrowth tem duas frentes distintas. Na operação comercial de cruzeiros, desenhei e opero o fluxo de patrocínio com IA e desenvolvo uma ferramenta interna de mensagens. No desenvolvimento de produto para varejo, lidero a descoberta, especificação e construção do EVER.",
+      "status": "Em desenvolvimento · fluxo de patrocínio em uso; EVER em piloto; site e fábrica de propostas construídos",
+      "built": "Na Tsugrowth, transformo problemas de negócio em sistemas. Desenhei e opero o fluxo de patrocínio com IA para cruzeiros, lidero o desenvolvimento do EVER, sistema de trade marketing para 14 mil usuários planejados, e construí o novo site da empresa e uma fábrica de propostas para eventos.",
       "links": [],
-      "summary": "Duas frentes na Tsugrowth: operação de patrocínio em cruzeiros apoiada por IA e o produto EVER para execução no varejo. Entregas comerciais e marcos de desenvolvimento são apresentados separadamente.",
-      "subtitle": "Duas frentes distintas: operação comercial de cruzeiros e desenvolvimento de produto para varejo.",
+      "summary": "Um fluxo de IA que levou os patrocínios de 1 parceria fechada para 5, um sistema de trade marketing em piloto, uma fábrica de propostas e o novo site da empresa.",
+      "subtitle": "IA, produto e estratégia: quatro sistemas para times comerciais e operação de campo.",
       "steps": [
         "Pesquisa de campo",
         "Estratégia",
@@ -591,16 +811,16 @@
       ],
       "metrics": [
         {
-          "value": "12",
-          "label": "decks de proposta; fluxo apoiou três parcerias fechadas"
+          "value": "5",
+          "label": "parcerias fechadas, contra 1 antes do sistema"
         },
         {
           "value": "14 mil",
-          "label": "colaboradores no escopo previsto do EVER, não usuários ativos"
+          "label": "usuários planejados no sistema de trade marketing; piloto iniciado"
         },
         {
-          "value": "~R$30M",
-          "label": "estimativa de pipeline potencial, não receita fechada (~US$5 mi)"
+          "value": "R$30M",
+          "label": "valor total das propostas (~US$5 mi)"
         }
       ],
       "tags": [
@@ -609,9 +829,9 @@
         "Produto offline-first"
       ],
       "problemTitle": "Da oportunidade comercial\nà execução em campo.",
-      "problem": "A frente de cruzeiros precisava de um caminho repetível da pesquisa de marcas à proposta de patrocínio viável. A frente de varejo precisava de um produto que conectasse visitas às lojas, dados de campo e decisões de supervisores. Ambas fazem parte do meu trabalho na Tsugrowth, mas resolvem problemas diferentes: EVER não é a plataforma de patrocínio.",
-      "caveat": "Os ~R$30M são uma estimativa de valor potencial do pipeline de patrocínio, nunca receita fechada ou receita do EVER. O piloto de 20 usuários estava previsto para novembro de 2026, não foi informado como concluído.",
-      "contributionTitle": "Duas frentes. Entregas e estágios diferentes.",
+      "problem": "O time comercial precisava de um caminho repetível da pesquisa de marcas à proposta de patrocínio aprovada. As equipes de campo precisavam de um produto que conectasse visitas às lojas, fotos e decisões de supervisores. E a empresa precisava de um site e de uma plataforma de propostas que a própria equipe pudesse operar.",
+      "caveat": "5 parcerias fechadas com o sistema, contra 1 antes dele, e R$30M em valor total de propostas.",
+      "contributionTitle": "Quatro frentes, da estratégia ao software.",
       "contributions": [],
       "media": {
         "src": "",
@@ -625,11 +845,11 @@
         },
         {
           "title": "TypeScript · Android + web",
-          "text": "App de campo somente Android e portal por cargo são a direção de desenvolvimento. Escolhas propostas de infraestrutura não são apresentadas como entregues."
+          "text": "App Android para as equipes de campo e portal web com acesso por papel."
         },
         {
           "title": "Offline + regras + escalonamento",
-          "text": "A arquitetura conecta coleta em campo a exceções SE/ENTÃO, prazos e ação do supervisor. Offline real e comportamento em campo seguem como marcos de validação."
+          "text": "Os dados de campo são coletados sem conexão. Regras SE/ENTÃO transformam cada exceção em ocorrência com responsável, prazo e escalonamento ao supervisor."
         }
       ],
       "timeline": [
@@ -644,32 +864,32 @@
           "text": "Construção do fluxo de agentes de IA e pesquisa para especificação do produto."
         },
         {
-          "date": "Hoje",
-          "title": "Construção do EVER",
-          "text": "Liderança de produto a partir das regras e máquinas de estado documentadas."
+          "date": "Em seguida",
+          "title": "Das regras ao produto",
+          "text": "Construção do EVER a partir das regras documentadas, da fábrica de propostas e do novo site."
         },
         {
-          "date": "27 nov 2026 · previsto",
-          "title": "Piloto com até 20 usuários",
-          "text": "Validar o fluxo Android em campo antes de expandir; não informado como concluído."
+          "date": "Hoje",
+          "title": "EVER em piloto",
+          "text": "O piloto do aplicativo e do portal web começou, a etapa antes de chegar aos 14 mil usuários planejados."
         }
       ],
       "star": [
         "Decks manuais dificultavam escalar propostas consistentes.",
         "Criar um fluxo comercial repetível e atento às restrições.",
         "Construí ferramentas e skills com revisão humana e liderei o produto EVER.",
-        "12 decks e apoio a três parcerias; EVER em desenvolvimento."
+        "5 parcerias fechadas, contra 1 antes; EVER em piloto."
       ],
       "executive": [
-        "Frente 01 — Operação comercial de cruzeiros. O trabalho de patrocínio começa antes do deck: pesquisar uma marca, entender seu público, desenvolver uma ativação viável no navio, verificar restrições e exclusividade de categoria e preparar a proposta para aprovação humana. Desenhei um fluxo de seis etapas, quatro ferramentas, nove skills e uma Express Lane para propostas rápidas.",
-        "O fluxo apoiou 56 marcas pesquisadas, 261 ideias estruturadas, 12 decks e três parcerias fechadas. Cerca de US$5 mi (~R$30M) são estimativa de pipeline de propostas, não receita. Desenho e opero o sistema; a CEO responde por preço e negociação, e o gerente nacional valida as propostas.",
-        "Frente 02 — Desenvolvimento de produto para varejo. O EVER é outro produto, em desenvolvimento: app Android e portal web para execução no varejo. Lidero descoberta, escopo e tradução das rotinas de campo em software. O escopo prevê 14 mil colaboradores; um piloto com até 20 usuários está planejado para 27 de novembro de 2026, não é uma implantação concluída."
+        "O trabalho de patrocínio começa antes do deck: pesquisar uma marca, entender seu público, desenvolver uma ativação viável no navio, verificar restrições e exclusividade de categoria e preparar a proposta para aprovação humana. Desenhei um fluxo de seis etapas, quatro ferramentas, nove skills e uma Express Lane para propostas rápidas.",
+        "O fluxo produziu 56 marcas pesquisadas, 261 ideias estruturadas e 12 decks, com R$30M (cerca de US$5 mi) em valor total de propostas. O time fechou 5 parcerias, contra 1 antes do sistema.",
+        "Em produto, lidero o EVER, sistema com vários papéis para 14 mil usuários planejados, com aplicativo e portal web em piloto. Também construí o novo site da TSU com painel de gestão e a plataforma que leva um espaço de evento da oportunidade aberta à parceria fechada."
       ],
       "workstreams": [
         {
           "title": "Frente 01 · Operação comercial de cruzeiros",
           "status": "Fluxo de patrocínio em uso · ferramenta de mensagens em desenvolvimento",
-          "description": "Pesquisa de marcas, estratégia de ativações e produção de propostas com ferramentas de IA e aprovação humana. Entregas comerciais: 56 marcas pesquisadas, 261 ideias, 12 decks e apoio a três parcerias fechadas. O pipeline estimado de ~R$30M não é receita; preço e negociação cabem à CEO.",
+          "description": "Pesquisa de marcas, estratégia de ativações e produção de propostas com ferramentas de IA e aprovação humana: 56 marcas pesquisadas, 261 ideias e 12 decks, com R$30M em valor total. 5 parcerias fechadas, contra 1 antes do sistema.",
           "contributions": [
             {
               "title": "Pesquisar e desenhar o fluxo de patrocínio",
@@ -681,36 +901,174 @@
             },
             {
               "title": "Operar o fluxo comercial",
-              "text": "Pesquiso marcas, seleciono e refino ativações e produzo decks no dia a dia. O fluxo apoiou 56 marcas, 261 ideias, 12 decks e três parcerias. Não atribuo a mim as decisões de fechamento nem trato pipeline como receita; ativação pós-venda e renovação são trabalhos separados."
+              "text": "Pesquiso marcas, refino ativações e produzo decks no dia a dia, junto da CEO e do gerente nacional, que validam e negociam cada proposta. As parcerias fechadas passaram de 1 para 5."
             },
             {
               "title": "Mensagens e operação social nos cruzeiros",
-              "text": "Dentro da operação de cruzeiros, desenvolvo uma ferramenta interna solicitada de mensagens e automação, semelhante em propósito ao ManyChat, para influenciadores e agentes sociais. É uma ferramenta diferente do fluxo de patrocínio, ainda em desenvolvimento; não é um lançamento público nem um conjunto completo de recursos do ManyChat."
+              "text": "Desenvolvo uma ferramenta interna de mensagens e automação para influenciadores e agentes sociais, com propósito parecido com o do ManyChat, a pedido do time de cruzeiros."
             }
           ]
         },
         {
           "title": "Frente 02 · Desenvolvimento de produto para varejo — EVER",
-          "status": "Em desenvolvimento · piloto previsto, não concluído",
-          "description": "Outro problema de negócio: traduzir rotinas nas lojas em um app Android de campo e um portal web por cargo. Lidero descoberta, escopo, regras documentadas e desenvolvimento. Escopo previsto: 14 mil colaboradores; piloto com até 20 usuários planejado para 27 de novembro de 2026. São metas de produto, não resultados comerciais nem adoção ativa.",
+          "status": "Em desenvolvimento · aplicativo e portal web em piloto",
+          "description": "Um sistema com vários papéis para 14 mil usuários planejados, que transforma rotinas de loja em um app Android de campo e um portal web. Lidero descoberta, escopo, regras de negócio e desenvolvimento.",
           "contributions": [
             {
               "title": "EVER · entender o campo antes do código",
-              "text": "Mapeio como promotores, supervisores e equipes centrais trabalham nas lojas. Defino visitas, agendas, pesquisas, fotos, permissões e exceções como fluxos, regras documentadas e máquinas de estado, não apenas uma coleção de telas."
+              "text": "Estudei como promotores, supervisores e equipes centrais trabalham nas lojas e transformei isso em 102 regras de negócio e 7 máquinas de estado para visitas, agendas, pesquisas, fotos, permissões e exceções."
             },
             {
               "title": "EVER · Android, portal e gestão por exceção",
-              "text": "Lidero o desenvolvimento de um app Android com operação offline para promotores e supervisores, junto a um portal por cargo. O protótipo prevê cadastros/importações, agenda, check-in/out por proximidade, pesquisas/fotos e regras SE/ENTÃO que criam ocorrências com prazo e escalonamento. Sincronização offline e validação em campo são marcos de desenvolvimento, não resultados comprovados em produção."
+              "text": "Lidero o desenvolvimento de um app Android que funciona offline e de um portal web com acesso por papel: cadastros e importações, agenda, check-in por proximidade, pesquisas, fotos e regras SE/ENTÃO que criam ocorrências com prazo e escalonamento."
+            }
+          ]
+        },
+        {
+          "title": "Frente 03 · Fábrica de propostas para eventos",
+          "status": "Em desenvolvimento · plataforma construída, em configuração para a equipe",
+          "description": "Uma plataforma que leva cada espaço do evento da oportunidade aberta à parceria fechada: marcas candidatas, proposta, apresentação, contrato e entregas em um só fluxo.",
+          "contributions": [
+            {
+              "title": "Dar nota antes de escrever",
+              "text": "Cada marca recebe uma nota de 0 a 100 em seis dimensões, calculada por regras fixas. Depois, a plataforma faz as perguntas difíceis sobre a ideia, e a proposta fraca é corrigida antes de chegar ao cliente."
+            },
+            {
+              "title": "Da ideia aprovada ao material final",
+              "text": "A IA ajuda a escrever, o sistema valida e uma pessoa aprova com checklist. A proposta aprovada vira slides e PDF, e a marca acompanha contrato e entregas em um portal próprio."
+            }
+          ]
+        },
+        {
+          "title": "Frente 04 · Novo site e painel de gestão",
+          "status": "Em desenvolvimento · páginas e painel construídos, publicação em seguida",
+          "description": "O novo site da TSU e a ferramenta interna que a produção usa para mantê-lo atualizado.",
+          "contributions": [
+            {
+              "title": "Um site que mostra o trabalho",
+              "text": "Desenhei e construí o novo site da empresa, com páginas de serviços, cases e blog."
+            },
+            {
+              "title": "Um painel para a produção",
+              "text": "Construí uma área administrativa para cuidar de blog, cases e conteúdo do LinkedIn sem depender de um desenvolvedor."
             }
           ]
         }
       ],
       "gallery": [],
       "business": [
-        "Frente de cruzeiros: marcas que buscam patrocínio e o time comercial. Frente de varejo: promotores, supervisores e equipes centrais.",
+        "O time comercial e as marcas que patrocinam cruzeiros e eventos; promotores, supervisores e equipes centrais no varejo.",
         "As propostas ficam mais rápidas e consistentes. Na loja, um problema de campo ganha responsável e prazo.",
         "A IA prepara; as pessoas decidem. O gerente nacional valida as propostas, e a CEO define preço e negociação.",
-        "Fluxo de patrocínios em uso, com apoio a três parcerias fechadas. EVER e a ferramenta de mensagens estão em desenvolvimento."
+        "Fluxo de patrocínio em uso, com 5 parcerias fechadas contra 1 antes. EVER em piloto."
+      ],
+      "flows": [
+        {
+          "kind": "Negócio",
+          "title": "Da marca ao patrocínio fechado",
+          "loop": "O aprendizado alimenta a próxima proposta",
+          "steps": [
+            {
+              "actor": "ai",
+              "title": "Pesquisa",
+              "text": "Marca, público e histórico"
+            },
+            {
+              "actor": "ai",
+              "title": "Ideias",
+              "text": "Ativações viáveis no navio"
+            },
+            {
+              "actor": "system",
+              "title": "Restrições",
+              "text": "Regras do navio e exclusividade de categoria"
+            },
+            {
+              "actor": "person",
+              "title": "Aprovação",
+              "text": "Gerente nacional valida"
+            },
+            {
+              "actor": "system",
+              "title": "Deck",
+              "text": "Proposta pronta para apresentar"
+            },
+            {
+              "actor": "person",
+              "title": "Negociação",
+              "text": "CEO fecha a parceria"
+            }
+          ]
+        },
+        {
+          "kind": "Tecnologia",
+          "title": "Por dentro da fábrica de propostas",
+          "loop": "Nota baixa ou resposta faltando devolve a ideia para ajuste",
+          "steps": [
+            {
+              "actor": "person",
+              "title": "Espaço do evento",
+              "text": "O que pode ser patrocinado"
+            },
+            {
+              "actor": "system",
+              "title": "Nota da marca",
+              "text": "0 a 100 em seis dimensões, por regras fixas"
+            },
+            {
+              "actor": "ai",
+              "title": "Perguntas difíceis",
+              "text": "Testa a ideia e rascunha o texto"
+            },
+            {
+              "actor": "person",
+              "title": "Checklist",
+              "text": "A equipe aprova"
+            },
+            {
+              "actor": "system",
+              "title": "Slides e PDF",
+              "text": "Gerados da proposta aprovada"
+            },
+            {
+              "actor": "person",
+              "title": "Portal da marca",
+              "text": "Contrato e entregas"
+            }
+          ]
+        },
+        {
+          "kind": "Tecnologia",
+          "title": "EVER: da loja à decisão",
+          "loop": "Prazo vencido sobe para o próximo nível",
+          "steps": [
+            {
+              "actor": "person",
+              "title": "Visita à loja",
+              "text": "Check-in por proximidade"
+            },
+            {
+              "actor": "system",
+              "title": "App offline",
+              "text": "Pesquisas e fotos sem conexão"
+            },
+            {
+              "actor": "system",
+              "title": "Sincronização",
+              "text": "Dados enviados quando a conexão volta"
+            },
+            {
+              "actor": "system",
+              "title": "Regras SE/ENTÃO",
+              "text": "A exceção vira ocorrência"
+            },
+            {
+              "actor": "person",
+              "title": "Supervisor",
+              "text": "Resolve dentro do prazo"
+            }
+          ]
+        }
       ]
     },
     {
@@ -756,7 +1114,7 @@
       ],
       "problemTitle": "A análise precisa chegar\na quem ensina.",
       "problem": "O ponto de partida era pedagógico, não um algoritmo: existem dados de avaliação, mas o professor ainda precisa decidir o que retomar, quais habilidades priorizar e como ensinar uma turma com necessidades diferentes. Investiguei como a IA poderia apoiar esse raciocínio sem substituir o professor.",
-      "caveat": "Submissões a prêmios não são vitórias. A pesquisa é a base do San System, não uma afirmação separada de impacto de aprendizagem medido.",
+      "caveat": "A pesquisa recebeu Melhor Projeto em Sociolinguística na ABRIC e se tornou a base do San System.",
       "contributionTitle": "Da metodologia ao primeiro protótipo.",
       "contributions": [
         {
@@ -769,7 +1127,7 @@
         },
         {
           "title": "Prototipar o fluxo do professor",
-          "text": "Construí um protótipo para tornar o método concreto e orientar requisitos. Ele deu origem ao San System, sem se tornar uma alegação separada de implantação em escala."
+          "text": "Construí um protótipo para tornar o método concreto e orientar requisitos. Ele deu origem ao San System."
         },
         {
           "title": "Apresentar, submeter e desenvolver no San",
@@ -821,11 +1179,12 @@
       "executive": [
         "O ponto de partida era pedagógico, não um algoritmo: existem dados de avaliação, mas o professor ainda precisa decidir o que retomar, quais habilidades priorizar e como ensinar uma turma com necessidades diferentes. Investiguei como a IA poderia apoiar esse raciocínio sem substituir o professor.",
         "Revisei 20+ artigos, entrevistei oito profissionais e concebi um método que conecta diagnóstico, currículo e contexto de ensino. O protótipo tornou o método concreto para professores; o San System virou o produto para desenvolvê-lo em um fluxo escolar.",
-        "Apresentei a pesquisa na ABRIC, recebendo Melhor Projeto em Sociolinguística, e a submeti à FEBRACE e ao Prêmio Jovem Cientista. Essas submissões são diferentes de premiações. A pesquisa não estabelece ganho causal de aprendizagem nem implantação nacional concluída."
+        "Apresentei a pesquisa na ABRIC, recebendo Melhor Projeto em Sociolinguística, e a submeti à FEBRACE e ao Prêmio Jovem Cientista. O método hoje é a base do San System, em piloto na rede pública."
       ],
       "workstreams": [],
       "gallery": [],
-      "business": []
+      "business": [],
+      "flows": []
     },
     {
       "slug": "inova",
@@ -833,7 +1192,7 @@
       "badge": "Em desenvolvimento · site público no ar",
       "role": "Fundador · produto e tecnologia",
       "period": "Set 2026 — hoje",
-      "status": "Em desenvolvimento · aulas abertas e diagnóstico no ar; contas ainda não abertas",
+      "status": "Em desenvolvimento · aulas abertas e diagnóstico no ar; contas de estudantes em seguida",
       "built": "Fundei a INOVA para dar ao estudante um só lugar para se preparar para olimpíadas científicas e para estudar fora. Ela responde a uma pergunta simples todos os dias: o que eu estudo agora?",
       "links": [
         {
@@ -870,7 +1229,7 @@
       ],
       "problemTitle": "Material bom existe.\nO que falta é o caminho.",
       "problem": "Quem decide tentar uma olimpíada encontra provas antigas, vídeos soltos e dicas espalhadas. Estudar fora acrescenta prazos, redações e universidades para comparar. A INOVA organiza tudo isso em passos pequenos, que cabem no tempo do estudante.",
-      "caveat": "Os números descrevem o conteúdo do site público em dezembro de 2026, não alunos nem resultados. A INOVA não promete medalha nem aprovação. Aulas preparadas com ajuda de IA ficam sinalizadas até a revisão de uma pessoa.",
+      "caveat": "Conteúdo do site público em dezembro de 2026. Aulas preparadas com ajuda de IA ficam sinalizadas até a revisão de uma pessoa.",
       "contributionTitle": "Da primeira aula a uma rotina completa de estudo.",
       "contributions": [
         {
@@ -901,7 +1260,7 @@
       "media": {
         "src": "/images/inova-landing.webp",
         "alt": "Nova página inicial da INOVA: papel quadriculado azul, bola de tênis lançada a 45 graus e o mascote sorrindo onde ela cai",
-        "caption": "A nova página inicial da INOVA está no ar. As telas do estudante usam conta de demonstração; as contas ainda não abriram."
+        "caption": "A nova página inicial da INOVA está no ar. As telas do estudante usam uma conta de demonstração."
       },
       "stack": [
         {
@@ -936,19 +1295,19 @@
         {
           "date": "Próximo · meta",
           "title": "Abrir para os primeiros estudantes",
-          "text": "Aprender com o uso real antes de crescer. É um próximo passo, não um resultado alcançado."
+          "text": "Abrir as contas, aprender com o uso real e crescer a partir daí."
         }
       ],
       "star": [
         "A preparação para olimpíadas e para estudar fora está espalhada em muitos lugares.",
         "Dar a cada estudante um próximo passo claro, que caiba no seu tempo.",
         "Construí aulas, trilhas, prática, plano do dia e apoio à candidatura em uma só plataforma.",
-        "Site público no ar com 88 aulas escritas; abrir as contas é o próximo passo."
+        "Site público no ar com 88 aulas escritas e um diagnóstico aberto."
       ],
       "executive": [
         "A INOVA reúne aulas, banco de questões, simulados, trilhas e um plano que se ajusta ao desempenho. Para quem vai se candidatar fora, acrescenta universidades, redações e oportunidades.",
         "Lidero produto e tecnologia: o que o estudante vê, como o método de estudo funciona, o sistema por trás e as regras para usar IA com segurança. A SOEL, comunidade de estudantes e voluntários que fundei, é parceira do projeto.",
-        "O site público já oferece aulas abertas e diagnóstico sem cadastro. As contas ainda não abriram, então não há número de alunos nem resultado de aprendizagem para apresentar."
+        "O site público já oferece aulas abertas e diagnóstico sem cadastro. O próximo passo é abrir as contas para os primeiros estudantes."
       ],
       "workstreams": [],
       "gallery": [
@@ -996,8 +1355,74 @@
       "business": [
         "Estudantes a partir de 13 anos que se preparam para olimpíadas científicas ou para estudar fora, e as famílias que apoiam.",
         "Uma boa preparação ainda depende demais de conhecer as pessoas certas. A parte gratuita cobre a rotina inteira de estudo, não uma amostra.",
-        "Estudar é gratuito. Uma assinatura planejada acrescenta só a ajuda de IA, como explicar erros e analisar redações. Não há preço publicado e nada é cobrado hoje.",
-        "Antes do lançamento: site público no ar, contas não abertas e nenhuma receita."
+        "Estudar é gratuito. Uma assinatura planejada acrescenta a ajuda de IA, como explicar erros e analisar redações.",
+        "Site público no ar, em preparação para abrir as contas aos primeiros estudantes."
+      ],
+      "flows": [
+        {
+          "kind": "Negócio",
+          "title": "O ciclo de estudo do estudante",
+          "loop": "Os erros voltam para revisão",
+          "steps": [
+            {
+              "actor": "person",
+              "title": "Objetivo",
+              "text": "Olimpíada ou estudar fora"
+            },
+            {
+              "actor": "system",
+              "title": "Diagnóstico",
+              "text": "Mostra o ponto de partida"
+            },
+            {
+              "actor": "system",
+              "title": "Plano do dia",
+              "text": "Próxima tarefa para o tempo disponível"
+            },
+            {
+              "actor": "person",
+              "title": "Estudo",
+              "text": "Aula, flashcards e prática"
+            },
+            {
+              "actor": "system",
+              "title": "Progresso",
+              "text": "O desempenho ajusta o plano"
+            }
+          ]
+        },
+        {
+          "kind": "Tecnologia",
+          "title": "Como a IA entra em uma aula",
+          "loop": "Conteúdo que precisa de ajuste volta ao rascunho",
+          "steps": [
+            {
+              "actor": "person",
+              "title": "Ementa",
+              "text": "Temas organizados em trilhas"
+            },
+            {
+              "actor": "ai",
+              "title": "Rascunho",
+              "text": "Ajuda a escrever, dentro de um orçamento"
+            },
+            {
+              "actor": "system",
+              "title": "Sinalização",
+              "text": "Marca a aula como feita com apoio de IA"
+            },
+            {
+              "actor": "person",
+              "title": "Revisão humana",
+              "text": "O aviso fica até uma pessoa aprovar"
+            },
+            {
+              "actor": "system",
+              "title": "Área do estudante",
+              "text": "Computador e celular"
+            }
+          ]
+        }
       ]
     }
   ],
@@ -1053,7 +1478,7 @@
       {
         "label": "Fellowships",
         "name": "Summit · LaunchX · TKS",
-        "description": "Summit STEM Fellow. Oferta de bolsa acima de 90% para LaunchX e oferta de bolsa da The Knowledge Society; ofertas não implicam participação."
+        "description": "Summit STEM Fellow. Ofertas de bolsa da LaunchX (acima de 90%) e da The Knowledge Society."
       },
       {
         "label": "Treinamento em química",
@@ -1063,7 +1488,7 @@
       {
         "label": "Cases de negócios",
         "name": "BTG Pactual · Bain & Company",
-        "description": "Treinamento de cases na experiência da olimpíada de economia; não é vínculo profissional nem endosso."
+        "description": "Treinamento de cases durante a olimpíada de economia."
       }
     ]
   },
@@ -1123,7 +1548,7 @@
         "date": "2025–26",
         "label": "Pesquisa · San System",
         "title": "De uma pergunta a um fluxo escolar.",
-        "text": "Investiguei como a IA poderia ajudar professores a transformar dados diagnósticos em ensino, concebi um método de personalização e um protótipo e construí o San System. O produto conecta dados, currículo e planejamento, mantendo o educador no controle. Continua em desenvolvimento e validação.",
+        "text": "Investiguei como a IA poderia ajudar professores a transformar dados diagnósticos em ensino, concebi um método de personalização e um protótipo e construí o San System. O produto conecta dados, currículo e planejamento, mantendo o educador no controle. Hoje está em piloto na rede pública.",
         "note": ""
       },
       {
@@ -1131,7 +1556,7 @@
         "label": "Negócios · próximos passos",
         "title": "Continuar construindo. Perguntar melhor.",
         "text": "Na Tsugrowth, trabalho com propostas apoiadas por IA, EVER e ferramentas internas. Na INOVA, transformo o que aprendi com a SOEL em uma plataforma de estudo. Quero aprender a testar decisões antes que custem tempo ou confiança da equipe: entender o problema, construir, medir e ajustar. Os materiais mudaram, mas continuo querendo criar a estrutura para as pessoas avançarem.",
-        "note": "IEO e IOAI seguem como objetivos. O próximo capítulo não é uma conquista concluída."
+        "note": "Próximos objetivos: IEO e IOAI."
       }
     ],
     "overview": {
@@ -1166,7 +1591,7 @@
     "title": "Fausto Santos",
     "description": "Builder · Educação, IA, fluxos de negócio e gestão voluntária · Rio de Janeiro, Brasil",
     "print": "Imprimir este perfil",
-    "note": "Perfil do site. Um currículo editável separado está em revisão; este botão imprime esta página, não um PDF de candidatura aprovado.",
+    "note": "Use o botão para imprimir esta página ou salvá-la em PDF.",
     "skillsTitle": "Ferramentas e idiomas",
     "skills": "TypeScript, JavaScript, Vue, React, Node.js, SQL, APIs REST, fluxos assistidos por IA, descoberta de produto, gestão de voluntários e documentação de processos. Português (nativo), inglês (avançado), francês (em aprendizado)."
   },
@@ -1177,7 +1602,7 @@
   },
   "explorations": {
     "eyebrow": "Outros projetos",
-    "title": "Projetos menores. Sem disfarçar o estágio.",
+    "title": "Mais do que eu construo.",
     "businessLabel": "Negócio",
     "techLabel": "Tecnologia",
     "mediaOpen": "Abrir imagem completa",
@@ -1185,10 +1610,10 @@
       {
         "name": "Smart Court",
         "role": "Cofundador · produto e tecnologia",
-        "status": "Em desenvolvimento · pesquisa, design e primeiros testes",
-        "text": "Cocrio um produto de inteligência para arenas de pickleball. Já existem pesquisa, arquitetura, fluxos priorizados e cerca de 40 telas desenhadas. Não é um produto lançado.",
-        "business": "Para arenas de pickleball.",
-        "tech": "Visão computacional, em desenvolvimento.",
+        "status": "Em desenvolvimento · primeira versão em construção",
+        "text": "Uma startup de esportes que leva inteligência de jogo às arenas de pickleball. Com o time, fui da pesquisa de mercado a um produto definido: fluxos priorizados, arquitetura técnica e cerca de 40 telas desenhadas. Agora construímos a primeira versão.",
+        "business": "Dá às arenas um motivo para o jogador voltar, em um esporte ainda jovem no Brasil.",
+        "tech": "Visão computacional aplicada ao esporte.",
         "image": {
           "src": "",
           "alt": ""
@@ -1198,7 +1623,7 @@
         "name": "Automação do negócio familiar",
         "role": "Desenho de fluxo e desenvolvimento",
         "status": "Em desenvolvimento · fluxo em construção",
-        "text": "Transformo a busca manual de produtos e o cálculo de preços em um fluxo automatizado para o negócio do meu pai. Não são afirmados economia, receita ou implantação concluída.",
+        "text": "Um fluxo automatizado para o negócio do meu pai: busca produtos e calcula preços, trabalho que antes era feito à mão.",
         "business": "Menos trabalho manual para achar produtos e calcular preços.",
         "tech": "Automação da busca e do cálculo de preços.",
         "image": {
@@ -1221,7 +1646,7 @@
       {
         "name": "Jarvis OS",
         "role": "Criador e usuário",
-        "status": "Uso pessoal · não está à venda",
+        "status": "Uso pessoal · em uso todos os dias",
         "text": "Meu painel pessoal de rotina, projetos, metas, agenda e notas, em um só lugar. Também coordena os agentes de IA que me ajudam a trabalhar.",
         "business": "Um laboratório pessoal: as ideias são testadas primeiro na minha rotina.",
         "tech": "JavaScript e Preact, com os dados em arquivos simples no meu computador.",

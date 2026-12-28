@@ -90,12 +90,36 @@ function StoryInvitation({ content, locale }: { content: Content; locale: Locale
   </section>;
 }
 
+function InternshipDetails({ text, close, name }: { text: Content["experience"]["details"]; close: string; name: string }) {
+  return <div id="internship-details" className="star-panel" popover="auto" role="dialog" aria-labelledby="internship-details-title">
+    <div className="star-panel-head"><div><p className="eyebrow">{name}</p><h4 id="internship-details-title">{text.title}</h4><p>{text.intro}</p></div>
+      <button type="button" className="star-panel-close" popoverTarget="internship-details" popoverTargetAction="hide">{close}<span aria-hidden="true"> ×</span></button></div>
+    <ol className="star-entries">{text.items.map((item) => <li key={item.title}><h5>{item.title}</h5>
+      <dl>{item.steps.map((step, i) => <div key={text.labels[i]}><dt>{text.labels[i]}</dt><dd>{step}</dd></div>)}</dl></li>)}</ol>
+  </div>;
+}
+
+function Flows({ project, text }: { project: Project; text: Content["work"] }) {
+  if (project.flows.length === 0) return null;
+  return <section className="section flows-section"><div className="container">
+    <Reveal><Eyebrow>{text.flows}</Eyebrow><h2>{text.flowsTitle}</h2>
+      <ul className="flow-legend">{Object.entries(text.flowActors).map(([actor, label]) => <li key={actor} data-actor={actor}>{label}</li>)}</ul></Reveal>
+    {project.flows.map((flow) => <figure className="flow" key={flow.title}>
+      <figcaption><span className="badge">{flow.kind}</span><h3>{flow.title}</h3></figcaption>
+      <ol className="flow-steps" style={{ "--steps": flow.steps.length } as CSSProperties}>{flow.steps.map((step) => <li key={step.title} data-actor={step.actor}>
+        <span className="micro">{text.flowActors[step.actor as keyof typeof text.flowActors]}</span><strong>{step.title}</strong><span>{step.text}</span></li>)}</ol>
+      <p className="flow-loop"><span aria-hidden="true">↺ </span>{flow.loop}</p>
+    </figure>)}
+  </div></section>;
+}
+
 function Experience({ content, locale, expanded = false }: { content: Content; locale: Locale; expanded?: boolean }) {
   const cards = content.experience.items.flatMap((item) => [<article className="experience-card" key={item.name}>
     <p className="micro experience-date">{item.date}</p>
     <h3>{item.slug ? <a href={href(locale, `projects/${item.slug}`)}>{item.name}<span aria-hidden="true"> ↗</span></a> : item.name}</h3>
     <p className="role">{item.role}</p>
     <ul className="experience-bullets">{item.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul>
+    {item.slug === content.experience.details.slug && <><button type="button" className="more-info" popoverTarget="internship-details">{content.experience.more}<span aria-hidden="true"> +</span></button><InternshipDetails text={content.experience.details} close={content.experience.close} name={item.name} /></>}
     {item.related.name && <a className="research-bridge" href={href(locale, `projects/${item.related.link}`)}>{content.work.researchStage}<span aria-hidden="true"> ↗</span></a>}
   </article>, ...(item.related.name ? [<article className="experience-card research-foundation" key={item.related.name}>
     <p className="micro">{item.related.date}</p><h3><a href={href(locale, `projects/${item.related.link}`)}>{item.related.name}<span aria-hidden="true"> ↗</span></a></h3>
@@ -296,12 +320,13 @@ function ProjectPage({ project, content, locale }: { project: Project; content: 
       </section>)}
       <div className="contribution-list">{project.contributions.map((item, i) => <Reveal className="contribution-item" key={item.title} index={i}><span className="micro blue">{String(i + 1).padStart(2, "0")}</span><h3>{item.title}</h3><p>{item.text}</p></Reveal>)}</div>
     </div></section>
+    <Flows project={project} text={work} />
     {project.gallery.length > 0 && <section className="section gallery-section"><div className="container">
       <Reveal><Eyebrow>{work.gallery}</Eyebrow><h2>{work.galleryTitle}</h2></Reveal>
       <div className="gallery-grid" data-count={project.gallery.length}>{project.gallery.map((item, i) => <Reveal key={item.src} index={i}><figure className="gallery-item"><a href={item.src} target="_blank" rel="noopener noreferrer"><Image src={item.src} alt={item.alt} width={1600} height={1000} sizes="(max-width: 760px) 90vw, 560px" /><span className="media-open">{work.mediaOpen}<span aria-hidden="true"> ↗</span></span></a><figcaption>{item.caption}</figcaption></figure></Reveal>)}</div>
       <p className="context-note">{project.media.caption}</p>
     </div></section>}
-    <section className="section project-numbers dark"><div className="container"><Reveal><Eyebrow>{work.numbers}</Eyebrow><Metrics items={project.metrics} /><p className="numbers-note">{project.caveat}</p></Reveal></div></section>
+    <section className="section project-numbers dark"><div className="container"><Reveal><Eyebrow>{work.numbers}</Eyebrow><Metrics items={project.metrics} /></Reveal></div></section>
     <section className="section stack-section"><div className="container split-layout"><Reveal><Eyebrow>{work.stack}</Eyebrow><h2>{work.stackTitle}</h2></Reveal><div>{project.stack.map((item, i) => <Reveal className="stack-item" key={item.title} index={i}><h3>{item.title}</h3><p>{item.text}</p></Reveal>)}</div></div></section>
     {project.business.length > 0 && <section className="section business-section"><div className="container"><Reveal><Eyebrow>{work.business}</Eyebrow><h2>{work.businessTitle}</h2></Reveal>
       <dl className="business-grid">{project.business.map((item, i) => <div key={work.businessLabels[i]}><dt>{work.businessLabels[i]}</dt><dd>{item}</dd></div>)}</dl>
