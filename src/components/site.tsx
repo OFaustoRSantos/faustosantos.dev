@@ -338,15 +338,36 @@ function ProjectPage({ project, content, locale }: { project: Project; content: 
   </ConstructionSections>;
 }
 
+type ResumeEntry = Content["resume"]["experience"][number];
+
+function ResumeSection({ id, title, children }: { id: string; title: string; children: ReactNode }) {
+  return <section className="cv-section" aria-labelledby={`cv-${id}`}><h2 id={`cv-${id}`}>{title}</h2><div>{children}</div></section>;
+}
+
+function ResumeEntries({ items, locale, linkLabel }: { items: ResumeEntry[]; locale: Locale; linkLabel: string }) {
+  return <>{items.map((item) => <article className="cv-entry" key={item.name}>
+    <div className="cv-entry-head"><h3>{item.name}</h3><p className="cv-date">{item.date}</p></div>
+    <p className="cv-role">{item.role}</p>
+    <ul>{item.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul>
+    {item.link && <a className="text-link cv-link" href={href(locale, item.link)}>{linkLabel}<span className="sr-only">: {item.name}</span><span aria-hidden="true"> ↗</span></a>}
+  </article>)}</>;
+}
+
 function ResumePage({ content, locale }: { content: Content; locale: Locale }) {
+  const { resume, contact } = content;
   return <div className="resume-page">
-    <PageHero eyebrow={content.resume.eyebrow} title={content.resume.title} description={content.resume.description}>
-      <div className="button-row"><PrintButton label={content.resume.print} /><a className="text-link" href={`mailto:${content.contact.email}`}>{content.contact.email}</a></div>
-      <p className="resume-note">{content.resume.note}</p>
+    <PageHero eyebrow={resume.eyebrow} title={resume.title} description={resume.headline}>
+      <ul className="cv-contact"><li>{resume.location}</li><li><a href={`mailto:${contact.email}`}>{contact.email}</a></li><li><a href={`https://${contact.linkedin}`}>{contact.linkedin}</a></li></ul>
+      <div className="button-row"><a className="button button-blue" href={resume.file} download>{resume.download}<span aria-hidden="true">↓</span></a><PrintButton label={resume.print} /></div>
     </PageHero>
-    <Experience content={content} locale={locale} />
-    <Olympiads content={content} /><Recognition content={content} />
-    <section className="section"><div className="container"><h2>{content.resume.skillsTitle}</h2><p className="skills-text">{content.resume.skills}</p><a className="text-link" href={`https://${content.contact.linkedin}`}>{content.contact.linkedin} ↗</a></div></section>
+    <div className="container cv-body">
+      <p className="cv-summary">{resume.summary}</p>
+      <ResumeSection id="education" title={resume.labels.education}><ResumeEntries items={resume.education} locale={locale} linkLabel={resume.fullProject} /></ResumeSection>
+      <ResumeSection id="experience" title={resume.labels.experience}><ResumeEntries items={resume.experience} locale={locale} linkLabel={resume.fullProject} /></ResumeSection>
+      <ResumeSection id="awards" title={resume.labels.awards}><ul className="cv-awards">{resume.awards.map((award) => <li key={award.name}><span className="cv-date">{award.date}</span><div><h3>{award.name}</h3><p>{award.detail}</p></div></li>)}</ul></ResumeSection>
+      <ResumeSection id="activities" title={resume.labels.activities}><ResumeEntries items={resume.activities} locale={locale} linkLabel={resume.fullProject} /></ResumeSection>
+      <ResumeSection id="skills" title={resume.labels.skills}><dl className="cv-skills">{resume.skills.map((skill) => <div key={skill.label}><dt>{skill.label}</dt><dd>{skill.text}</dd></div>)}</dl></ResumeSection>
+    </div>
   </div>;
 }
 

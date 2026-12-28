@@ -175,7 +175,9 @@ test("the selected portfolio prioritizes four builds and flags unfinished produc
 
 test("latest corrections distinguish delivered work, reach, pipeline and future builds", () => {
   for (const content of [en, pt]) {
-    assert.doesNotMatch(JSON.stringify(content), /15K|15\.000|Top 45|Python|FastAPI|nonprofit|sem fins lucrativos|O Globo|70%\+/);
+    // Python is a personal skill on the resume, never part of a project stack.
+    assert.doesNotMatch(JSON.stringify({ ...content, resume: { ...content.resume, skills: [] } }), /Python/);
+    assert.doesNotMatch(JSON.stringify(content), /15K|15\.000|Top 45|FastAPI|nonprofit|sem fins lucrativos|O Globo|70%\+/);
     assert.match(JSON.stringify(content.projects[1].executive), /Node\.js\/TypeScript/);
     assert.match(content.projects[1].contributions[1].text, /50/);
     assert.match(content.recognition.items[2].description, /90%/);
