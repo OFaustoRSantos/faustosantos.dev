@@ -8,7 +8,7 @@ export type Route = { page: "home" | "work" | "story" | "resume" } | { page: "pr
 
 const translations: Record<Locale, Content> = { en, pt };
 export const getContent = (locale: Locale): Content => translations[locale];
-export const siteUrl = "https://faustosantos.dev";
+export const siteUrl = "https://faustosantos.vercel.app";
 
 export function href(locale: Locale, path = ""): string {
   return `${locale === "pt" ? "/pt" : ""}/${path ? `${path}/` : ""}`;

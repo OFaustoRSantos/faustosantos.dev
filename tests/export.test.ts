@@ -25,8 +25,8 @@ test("production export contains every localized page, metadata and working inte
       assert.match(html, new RegExp(`<html lang="${locale === "pt" ? "pt-BR" : "en"}"`));
       assert.equal((html.match(/<h1(?:\s|>)/g) ?? []).length, 1, `${url}: single h1`);
       assert.ok(html.includes(`rel="canonical" href="${siteUrl}${url}"`), `${url}: canonical`);
-      assert.equal(new URL(siteUrl).hostname, "faustosantos.dev");
-      assert.doesNotMatch(html, /faustosantos\.vercel\.app/, `${url}: use canonical domain only`);
+      assert.equal(new URL(siteUrl).hostname, "faustosantos.vercel.app");
+      assert.doesNotMatch(html, /faustosantos\.dev/, `${url}: use canonical domain only`);
       assert.ok(html.includes('hrefLang="en"'), `${url}: English alternate`);
       assert.ok(html.includes('hrefLang="pt-BR"'), `${url}: Portuguese alternate`);
       assert.ok(html.includes('id="main"'), `${url}: skip-link target`);
