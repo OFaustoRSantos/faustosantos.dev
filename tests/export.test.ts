@@ -123,8 +123,8 @@ test("the English root and Portuguese /pt export the four featured projects", { 
     const cards = html.match(/<h3><a href="[^"]*projects\/([^/]+)\//g) ?? [];
     assert.deepEqual(cards.slice(-4).map((card) => card.match(/projects\/([^/]+)/)![1]), ["tsugrowth", "sistema-san", "inova", "soel"]);
     assert.match(html, /class="experience-track" role="region"/);
-    assert.equal((html.match(/class="experience-card(?: research-foundation)?"/g) ?? []).length, 5);
-    assert.equal((html.match(/class="experience-bullets"/g) ?? []).length, 5);
+    assert.equal((html.match(/class="experience-card(?: research-foundation)?"/g) ?? []).length, 7);
+    assert.equal((html.match(/class="experience-bullets"/g) ?? []).length, 7);
     assert.equal((html.match(/class="exploration-card"/g) ?? []).length, 4);
     assert.doesNotMatch(html, /autoplay|Top 45|15K\+|nonprofit|Python/);
   }
@@ -146,8 +146,9 @@ test("every case opens with an executive summary, role and status, without empty
       assert.doesNotMatch(html, />Evidence<|>Evidência<|Project archive|Project Archive|Arquivo do projeto|No public demonstration|Nenhuma demonstração pública|media-pending|media-placeholder/);
       if (["sistema-san", "inova"].includes(project)) assert.match(html, /class="project-media"/);
       else assert.doesNotMatch(html, /class="project-media"/);
-      assert.equal((html.match(/class="gallery-item"/g) ?? []).length, ({ "sistema-san": 3, inova: 8 } as Record<string, number>)[project] ?? 0);
+      assert.equal((html.match(/class="gallery-item"/g) ?? []).length, ({ "sistema-san": 4, inova: 8 } as Record<string, number>)[project] ?? 0);
       assert.equal(html.includes('class="section business-section"'), project !== "research");
+      assert.equal((html.match(/class="flow"/g) ?? []).length, ({ "sistema-san": 2, inova: 2, soel: 1, tsugrowth: 3 } as Record<string, number>)[project] ?? 0);
       if (project === "tsugrowth") assert.doesNotMatch(html, /class="case-links"|app.notion.com/);
       else assert.match(html, /class="case-links"/);
       if (project !== "research") assert.match(html, /class="case-status is-progress"/);
@@ -160,16 +161,16 @@ test("every case opens with an executive summary, role and status, without empty
   }
 });
 
-test("Tsugrowth renders two separately labeled fronts under the company name", { skip: !exported }, () => {
+test("Tsugrowth renders four separately labeled fronts under the company name", { skip: !exported }, () => {
   for (const locale of ["en", "pt"] as const) {
     const html = htmlFor(href(locale, "projects/tsugrowth"));
     assert.match(html, /<h1>Tsugrowth<\/h1>/);
     assert.doesNotMatch(html, /Tsugrowth \/ EVER|Three workstreams|Três frentes/);
-    assert.equal((html.match(/class="case-workstream"/g) ?? []).length, 2);
+    assert.equal((html.match(/class="case-workstream"/g) ?? []).length, 4);
     assert.match(html, /aria-labelledby="workstream-0"/);
     assert.match(html, /aria-labelledby="workstream-1"/);
-    assert.equal((html.match(/class="workstream-status"/g) ?? []).length, 2);
-    assert.equal((html.match(/class="contribution-item"/g) ?? []).length, 6);
+    assert.equal((html.match(/class="workstream-status"/g) ?? []).length, 4);
+    assert.equal((html.match(/class="contribution-item"/g) ?? []).length, 10);
   }
 });
 

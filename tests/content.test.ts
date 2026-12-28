@@ -41,13 +41,13 @@ test("unknown and malformed routes do not resolve to a success page", () => {
   }
 });
 
-test("Tsugrowth separates cruise operations from EVER product development", () => {
+test("Tsugrowth separates its four fronts", () => {
   for (const locale of ["en", "pt"] as const) {
     const project = getContent(locale).projects.find(project => project.slug === "tsugrowth")!;
     assert.equal(project.name, "Tsugrowth");
     assert.equal(project.contributions.length, 0);
-    assert.equal(project.workstreams.length, 2);
-    const [cruise, retail] = project.workstreams;
+    assert.equal(project.workstreams.length, 4);
+    const [cruise, retail, factory, website] = project.workstreams;
     assert.equal(cruise.contributions.length, 4);
     assert.equal(retail.contributions.length, 2);
     assert.match(cruise.description, /56.*261.*12/);
@@ -56,7 +56,11 @@ test("Tsugrowth separates cruise operations from EVER product development", () =
     assert.match(retail.title, /EVER/);
     assert.match(retail.status, /Work in Progress|Em desenvolvimento/);
     assert.match(retail.description, /14,000|14 mil/);
-    assert.match(retail.description, /27.*2026/);
+    assert.match(retail.status, /in pilot|em piloto/);
+    assert.match(factory.title, /Proposal factory|Fábrica de propostas/);
+    assert.match(website.title, /back-office|painel de gestão/);
+    assert.equal(factory.contributions.length, 2);
+    assert.equal(website.contributions.length, 2);
     assert.doesNotMatch(JSON.stringify(retail), /R\$30M|ManyChat|261/);
   }
 });
@@ -69,15 +73,15 @@ test("project identities and metrics remain consistent across languages", () => 
   for (const locale of ["en", "pt"] as const) {
     const content = getContent(locale);
     assert.equal(content.hero.milestones.length, 5);
-    assert.equal(content.experience.items.length, 4);
-    assert.deepEqual(content.experience.items.map((item) => item.slug), ["tsugrowth", "sistema-san", "soel", ""]);
+    assert.equal(content.experience.items.length, 6);
+    assert.deepEqual(content.experience.items.map((item) => item.slug), ["tsugrowth", "sistema-san", "inova", "soel", "", ""]);
     for (const item of content.experience.items) assert.equal(item.bullets.length, 3);
     assert.equal(content.experience.items[1].related.bullets.length, 3);
     assert.equal(content.experience.items[1].related.link, "research");
     for (const project of content.projects) {
       assert.match(project.slug, /^[a-z0-9-]+$/);
       assert.equal(project.metrics.length, 3);
-      assert.equal(project.contributions.length + project.workstreams.reduce((total, front) => total + front.contributions.length, 0), { "sistema-san": 5, soel: 5, tsugrowth: 6, research: 4, inova: 6 }[project.slug]);
+      assert.equal(project.contributions.length + project.workstreams.reduce((total, front) => total + front.contributions.length, 0), { "sistema-san": 5, soel: 5, tsugrowth: 10, research: 4, inova: 6 }[project.slug]);
       assert.ok(project.built.trim());
       assert.equal(project.executive.length, 3);
       assert.ok(project.status.trim());
@@ -102,13 +106,19 @@ test("project identities and metrics remain consistent across languages", () => 
   }
 });
 
-test("goals, estimates and ambiguous research rankings are not reported as completed results", () => {
-  assert.match(en.projects[2].metrics[2].label, /estimate, not closed revenue/);
-  assert.match(pt.projects[2].metrics[2].label, /estimativa.*não receita/);
+test("figures say what they measure, without self-deprecating disclaimers", () => {
+  for (const content of [en, pt]) {
+    const tsugrowth = content.projects[2];
+    assert.equal(tsugrowth.metrics[0].value, "5");
+    assert.match(tsugrowth.metrics[0].label, /compared with 1 before|contra 1 antes/);
+    assert.match(tsugrowth.metrics[1].label, /planned users.*pilot started|usuários planejados.*piloto iniciado/);
+    assert.match(tsugrowth.metrics[2].label, /total value of proposals|valor total das propostas/);
+    assert.match(content.stats[0].label, /proposals|propostas/);
+    assert.match(content.stats[1].label, /planned users|usuários planejados/);
+    assert.doesNotMatch(JSON.stringify(content), /not active users|não usuários ativos|Submission is not|Submissão não é|not closed revenue|não receita|Honest about|Sem disfarçar|do not claim|not a claim|does not prove|não comprova/);
+  }
   assert.match(en.olympiads.items[0].date, /goal/);
   assert.match(pt.olympiads.items[0].date, /objetivo/);
-  assert.match(en.projects[2].timeline[3].date, /planned/);
-  assert.match(pt.projects[2].timeline[3].date, /previsto/);
   assert.doesNotMatch(JSON.stringify(en.projects[3].metrics), /2 of 8|2nd/);
 });
 
@@ -183,10 +193,9 @@ test("latest corrections distinguish delivered work, reach, pipeline and future 
     }
     assert.equal(content.explorations.items[0].image.src, "", "Smart Court screens are confidential");
     for (const project of content.projects.filter((project) => project.slug !== "research")) assert.equal(project.star.length, 4);
-    assert.match(content.projects[2].metrics[1].label, /not active users|não usuários ativos/);
     assert.match(content.experience.items[0].bullets[1], /56.*261.*12/);
-    assert.match(content.experience.items[3].bullets[1], /24.*000|24 mil/);
-    assert.match(content.experience.items[3].bullets[2], /45.*20/);
+    assert.match(content.experience.items[5].bullets[1], /24.*000|24 mil/);
+    assert.match(content.experience.items[5].bullets[2], /45.*20/);
   }
 });
 
@@ -202,8 +211,8 @@ test("every product describes its business and shows only optimized, captioned s
     assert.equal(content.projects[2].gallery.length, 0, "Tsugrowth internal screens are confidential");
     const inova = content.projects[4];
     assert.match(inova.media.caption, /demonstration account|conta de demonstração/);
-    assert.match(inova.business[2], /No price is published|Não há preço publicado/);
-    assert.match(inova.caveat, /does not promise|não promete/);
+    assert.match(inova.business[2], /planned subscription|assinatura planejada/);
+    assert.match(inova.caveat, /until a person reviews|até a revisão de uma pessoa/);
   }
 });
 
@@ -228,9 +237,29 @@ test("selected photography and public San evidence replace placeholders without 
     assert.match(content.projects[3].links[0].url, /^https:\/\/docs.google.com\/document\//);
     assert.match(JSON.stringify(content.projects[1].executive), /241/);
     assert.match(JSON.stringify(content.projects[1].contributions), /MCP.*Granola/);
-    assert.match(JSON.stringify(content.projects[2].executive), /27/);
+    assert.match(JSON.stringify(content.projects[2].executive), /pilot|piloto/);
     assert.match(JSON.stringify(content.projects[2].workstreams[0].contributions), /ManyChat/);
     assert.ok(existsSync(join(process.cwd(), "public", content.story.school.src)));
     assert.equal(content.story.overview.paragraphs.length, 3);
+  }
+});
+
+test("internship details follow the STAR method and every project flow is complete", () => {
+  for (const content of [en, pt]) {
+    const { details } = content.experience;
+    assert.ok(content.experience.items.some((item) => item.slug === details.slug));
+    assert.equal(details.labels.length, 4);
+    assert.equal(details.items.length, 6);
+    for (const item of details.items) assert.equal(item.steps.filter((step) => step.trim()).length, 4);
+    for (const project of content.projects) {
+      assert.equal(project.flows.length > 0, project.slug !== "research");
+      for (const flow of project.flows) {
+        assert.ok(flow.kind.trim() && flow.title.trim() && flow.loop.trim());
+        assert.ok(flow.steps.length >= 4 && flow.steps.length <= 6);
+        for (const step of flow.steps) assert.ok(step.actor in content.work.flowActors && step.title.trim() && step.text.trim());
+      }
+    }
+    assert.match(content.projects[0].metrics[1].label, /CRE/);
+    assert.equal(content.projects[0].metrics[1].value, "4");
   }
 });
